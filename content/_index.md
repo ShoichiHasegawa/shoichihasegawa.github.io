@@ -217,7 +217,7 @@ sections:
         1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/news/detail/?id=3079">優勝 (RoboCup Japan Open 2022 @Home DSPL Technical Challenge), Mar. 2023.</div>
         1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/news/detail/?id=3011">Best Paper Award (SII 2023)</a>, <strong>💰1000 USD</strong>, Jan. 2023.</div>
         1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/news/detail/?id=3011">SICE International Young Authors Award (SII 2023)</a>, <strong>💰1000 USD</strong>, Jan. 2023.</div>
-        1. <div style="font-size: 0.8em"><a href="http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1266730/">World Robot Summit 2020 Service Category Partner Robot Challenge (Real Space) SCREEN賞 (京都クオリアフォーラム2022 博士キャリアメッセ KYOTO)</a>, Nov. 2022.</div>
+        1. <div style="font-size: 0.8em"><a href="http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1266730/">SCREEN賞 (京都クオリアフォーラム2022 博士キャリアメッセ KYOTO)</a>, Nov. 2022.</div>
         1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/news/detail/?id=2328">WRS実行委員長賞 (World Robot Summit 2020 Service Category Partner Robot Challenge (Real Space))</a>, Sep. 2021.</div>
         1. <div style="font-size: 0.8em"><a href="https://rits-kiyukai.com/%E6%A9%9F%E5%8F%8B%E4%BC%9A%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E7%89%88%E7%AC%AC98%E5%9B%9E%E2%91%A1%E3%80%8C2019%E5%B9%B4%E5%BA%A6%E6%A9%9F%E5%8F%8B%E4%BC%9A/">立命館大学機友会 機友会賞</a>, Mar. 2020.</div>
 
