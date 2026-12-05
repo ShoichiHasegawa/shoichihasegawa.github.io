@@ -40,9 +40,18 @@
   - [ ] 段階3：研究テーマの中身（ユーザーから受領待ち。今は「研究テーマ1/2（仮）」）
   - [ ] 段階4：業績詳細（A案：種類別の文章リストを `content/ja/publications.md` に）
   - [ ] 段階5：リソースの中身（今は仮）
-  - [ ] 英語版に同じ構成を作る
+  - 英語版に同じ構成を作る（3段階）
+    - [x] 英1：骨組みとメニュー。`menus.yaml`（英語メニュー）を日本語と同じ8項目に。
+          `content/en/experience.md` → `about.md`（`/en/experience/` は alias）。research / projects /
+          publications / resources / links を追加（公開サイトで確認済み 2026-12-06）
+    - [ ] 英2：英語ホームを日本語と同じ並びに（Bio → My Research → Outside Activities（OIT-RITS, RPATH
+          `/en/`）→ News → Research Themes → Projects → Representative Papers）。Experience / Awards /
+          Fellowships / Skills はホームから外す
+    - [ ] 英3：英語 About me を日本語と同じ構成に（Career / Education / Fellowships / Awards 全件 /
+          Committees / Outreach / Skills / Languages）。未訳分は英訳してユーザー確認
 
 ## 次にやること
+- 英語版の英2（ホーム組み替え）→ 英3（About me）。
 - Phase 6 段階3（研究テーマ）：ユーザーから中身を受け取ってから。先に段階4（業績詳細）でも可。
 
 ## メモ
@@ -51,6 +60,8 @@
   今は `total` と `en_papers`（= ルートのホームに出る論文数）を見る。必要なら集計式を直す。
 - build-check の notice は GitHub API（公開リポジトリなので認証不要）で取れる：
   `actions/runs?head_sha=...` → `runs/{id}/jobs` → `check-runs/{job_id}/annotations`。
+  英1 時点の値：total=127、en_papers=13。
+- エイリアスは書いたとおりの絶対パスで出る（マルチホストでないので言語接頭辞は付かない）。英語は `/en/...` と書く。
 
 ## 保留・見送り
 - Hugo 本体（0.136.5）やテーマ（blox-tailwind 0.3.1）の更新：表示崩れリスクがあるため Phase 5 では対象外。
