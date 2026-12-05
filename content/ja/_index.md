@@ -3,6 +3,8 @@
 title: ""
 date: 2022-10-24
 type: landing
+aliases:
+  - /ja/
 
 design:
   # Default section spacing

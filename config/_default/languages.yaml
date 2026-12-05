@@ -1,21 +1,22 @@
 # Languages
 #   Create a section for each of your site's languages.
 #   Documentation: https://docs.hugoblox.com/reference/language/
-#   English is served at `/`, Japanese at `/ja/`.
+#   Japanese is served at `/` (defaultContentLanguage in hugo.yaml), English at `/en/`.
+#   Menu URLs are written without the language prefix; the theme adds it (relLangURL).
 #   Publications, events and news live only in content/en/ and are shared
 #   with Japanese through the content mounts in module.yaml.
 
-# Default language
 en:
   languageCode: en-us
   languageName: English
-  weight: 1
+  weight: 2
   contentDir: content/en
 
+# Default language
 ja:
   languageCode: ja
   languageName: 日本語
-  weight: 2
+  weight: 1
   contentDir: content/ja
   title: 長谷川 翔一
   params:
@@ -29,26 +30,26 @@ ja:
   menus:
     main:
       - name: ホーム
-        url: /ja/
+        url: /
         weight: 10
       - name: お知らせ
-        url: /ja/post/
+        url: /post/
         weight: 20
       - name: About me
-        url: /ja/about/
+        url: /about/
         weight: 30
       - name: 研究テーマ
-        url: /ja/research/
+        url: /research/
         weight: 40
       - name: 研究プロジェクト
-        url: /ja/projects/
+        url: /projects/
         weight: 50
       - name: 業績詳細
-        url: /ja/publications/
+        url: /publications/
         weight: 60
       - name: リソース
-        url: /ja/resources/
+        url: /resources/
         weight: 70
       - name: Link
-        url: /ja/links/
+        url: /links/
         weight: 80

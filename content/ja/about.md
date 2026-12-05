@@ -4,6 +4,8 @@ date: 2023-10-24
 type: landing
 aliases:
   - /ja/experience/
+  - /ja/about/
+  - /experience/
 
 design:
   spacing: '5rem'
