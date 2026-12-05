@@ -14,7 +14,6 @@ author_notes:
   - "Equal contribution"
 date: "2024-01-01T00:00:00Z"
 doi: ""
-publishDate: "2026-12-06T00:00:00Z"
 publication_types: ["article-journal"]
 publication: "*Journal of RSJ Letter*"
 publication_short: "JRSJ Letter"

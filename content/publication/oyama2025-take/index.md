@@ -11,7 +11,6 @@ author_notes:
   - "Corresponding author"
 date: "2025-08-01T00:00:00Z"
 doi: ""
-publishDate: "2026-12-06T00:00:00Z"
 publication_types: ["paper-conference"]
 publication: "*IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)*, Netherlands"
 publication_short: "RO-MAN 2025"

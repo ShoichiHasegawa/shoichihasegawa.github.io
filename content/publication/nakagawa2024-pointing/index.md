@@ -11,7 +11,6 @@ author_notes:
   - "Corresponding author"
 date: "2024-10-01T00:00:00Z"
 doi: ""
-publishDate: "2026-12-06T00:00:00Z"
 publication_types: ["paper-conference"]
 publication: "*IEEE International Conference on Systems, Man, and Cybernetics (SMC)*, pp. 2949-2956, Malaysia"
 publication_short: "SMC 2024"

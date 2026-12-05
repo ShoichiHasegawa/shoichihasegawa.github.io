@@ -9,7 +9,6 @@ authors:
   - 谷口 忠大
 date: "2023-09-01T00:00:00Z"
 doi: ""
-publishDate: "2026-12-06T00:00:00Z"
 publication_types: ["paper-conference"]
 publication: "*第41回日本ロボット学会学術講演会 (RSJ)*, 大阪"
 publication_short: "RSJ 2023"

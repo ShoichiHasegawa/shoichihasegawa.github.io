@@ -8,7 +8,6 @@ authors:
   - T. Taniguchi
 date: "2023-01-01T00:00:00Z"
 doi: "10.1080/18824889.2023.2283954"
-publishDate: "2026-12-06T00:00:00Z"
 publication_types: ["article-journal"]
 publication: "*SICE Journal of Control, Measurement, and System Integration (SICE JCMSI)*, Vol. 16, No. 1, pp. 400-422"
 publication_short: "SICE JCMSI"

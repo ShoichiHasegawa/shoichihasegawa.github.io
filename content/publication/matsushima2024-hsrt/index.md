@@ -26,7 +26,6 @@ authors:
   - 岩澤 有祐
 date: "2024-09-01T00:00:00Z"
 doi: ""
-publishDate: "2026-12-06T00:00:00Z"
 publication_types: ["paper-conference"]
 publication: "*第42回日本ロボット学会学術講演会 (RSJ)*, 大阪"
 publication_short: "RSJ 2024"

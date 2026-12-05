@@ -26,7 +26,6 @@ author_notes:
   - "Corresponding author"
 date: "2025-07-01T00:00:00Z"
 doi: ""
-publishDate: "2026-12-06T00:00:00Z"
 publication_types: ["paper-conference"]
 publication: "*IEEE International Conference on Advanced Robotics and its Social Impacts (ARSO)*, Japan"
 publication_short: "ARSO 2025"

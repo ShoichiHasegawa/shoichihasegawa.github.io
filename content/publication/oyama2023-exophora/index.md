@@ -9,7 +9,6 @@ authors:
   - T. Taniguchi
 date: "2023-08-01T00:00:00Z"
 doi: ""
-publishDate: "2026-12-06T00:00:00Z"
 publication_types: ["paper-conference"]
 publication: "*IEEE International Conference on Robot & Human Interactive Communication (RO-MAN)*, pp. 2617-2623, Korea"
 publication_short: "RO-MAN 2023"

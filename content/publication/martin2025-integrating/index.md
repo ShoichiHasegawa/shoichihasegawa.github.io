@@ -19,7 +19,6 @@ author_notes:
   - "Corresponding author"
 date: "2025-01-01T00:00:00Z"
 doi: ""
-publishDate: "2026-12-06T00:00:00Z"
 publication_types: ["paper-conference"]
 publication: "*IEEE/SICE International Symposium on System Integration (SII)*, pp. 1053-1059, Germany"
 publication_short: "SII 2025"

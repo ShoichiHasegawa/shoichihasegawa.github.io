@@ -12,7 +12,6 @@ author_notes:
   - "Corresponding author"
 date: "2024-12-01T00:00:00Z"
 doi: ""
-publishDate: "2026-12-06T00:00:00Z"
 publication_types: ["paper-conference"]
 publication: "*IEEE International Conference on Robotic Computing (IRC)*, pp. 139-146, Japan"
 publication_short: "IRC 2024"

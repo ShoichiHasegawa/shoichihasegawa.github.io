@@ -12,7 +12,6 @@ author_notes:
   - "Corresponding author"
 date: "2024-10-01T00:00:00Z"
 doi: ""
-publishDate: "2026-12-06T00:00:00Z"
 publication_types: ["paper-conference"]
 publication: "*IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*, Abu Dhabi"
 publication_short: "IROS 2024"
