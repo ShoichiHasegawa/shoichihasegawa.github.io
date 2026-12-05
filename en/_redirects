@@ -1,0 +1,7 @@
+# Netlify redirects
+# Automatically generated
+# Documentation: https://docs.netlify.com/routing/redirects/
+/en/ja/experience/ /about/
+/en/ja/about/ /about/
+/en/experience/ /about/
+/en/ja/ /
