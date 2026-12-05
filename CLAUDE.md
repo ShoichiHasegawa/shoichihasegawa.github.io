@@ -46,15 +46,15 @@
           publications / resources / links を追加（公開サイトで確認済み 2026-12-06）
     - [x] 英2：英語ホームを日本語と同じ並びに（Bio → My Research → Outside Activities（OIT-RITS, RPATH
           `/en/`）→ News → Research Themes → Projects → Representative Papers）。Experience / Awards /
-          Fellowships / Skills / Languages はホームから外した（公開サイトで確認済み 2026-12-06）。
-          ※ フェローシップ・代表受賞の英文は英3で About me に移すまでサイトに出ていない
-          （git の 23509a8 時点の `content/en/_index.md` にある）
-    - [ ] 英3：英語 About me を日本語と同じ構成に（Career / Education / Fellowships / Awards 全件 /
-          Committees / Outreach / Skills / Languages）。未訳分は英訳してユーザー確認
+          Fellowships / Skills / Languages はホームから外した（公開サイトで確認済み 2026-12-06）
+    - [x] 英3：英語 About me を日本語と同じ構成に（Career / Education & Degree / Fellowships &
+          Scholarships / Awards 全35件 / Committees / Outreach / Skills & Hobbies / Languages）。
+          未訳分は英訳しユーザー確認済み。受賞の表は日本語版に合わせ賞金額なし（公開サイトで確認済み 2026-12-06）
+    - 今後 `content/ja/about.md` を更新したら `content/en/about.md` も同じように更新する
 
 ## 次にやること
-- 英語版の英3（About me）。
 - Phase 6 段階3（研究テーマ）：ユーザーから中身を受け取ってから。先に段階4（業績詳細）でも可。
+  日本語と英語（`content/en/research/` など）の両方に入れる。
 
 ## メモ
 - この PC には Python / Node が無い。ファイル加工は Edit ツールか Perl を使う。
