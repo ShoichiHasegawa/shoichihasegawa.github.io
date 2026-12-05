@@ -44,14 +44,16 @@
     - [x] 英1：骨組みとメニュー。`menus.yaml`（英語メニュー）を日本語と同じ8項目に。
           `content/en/experience.md` → `about.md`（`/en/experience/` は alias）。research / projects /
           publications / resources / links を追加（公開サイトで確認済み 2026-12-06）
-    - [ ] 英2：英語ホームを日本語と同じ並びに（Bio → My Research → Outside Activities（OIT-RITS, RPATH
+    - [x] 英2：英語ホームを日本語と同じ並びに（Bio → My Research → Outside Activities（OIT-RITS, RPATH
           `/en/`）→ News → Research Themes → Projects → Representative Papers）。Experience / Awards /
-          Fellowships / Skills はホームから外す
+          Fellowships / Skills / Languages はホームから外した（公開サイトで確認済み 2026-12-06）。
+          ※ フェローシップ・代表受賞の英文は英3で About me に移すまでサイトに出ていない
+          （git の 23509a8 時点の `content/en/_index.md` にある）
     - [ ] 英3：英語 About me を日本語と同じ構成に（Career / Education / Fellowships / Awards 全件 /
           Committees / Outreach / Skills / Languages）。未訳分は英訳してユーザー確認
 
 ## 次にやること
-- 英語版の英2（ホーム組み替え）→ 英3（About me）。
+- 英語版の英3（About me）。
 - Phase 6 段階3（研究テーマ）：ユーザーから中身を受け取ってから。先に段階4（業績詳細）でも可。
 
 ## メモ
@@ -61,6 +63,9 @@
 - build-check の notice は GitHub API（公開リポジトリなので認証不要）で取れる：
   `actions/runs?head_sha=...` → `runs/{id}/jobs` → `check-runs/{job_id}/annotations`。
   英1 時点の値：total=127、en_papers=13。
+- GitHub API は認証なしだと 1 時間 60 回まで。until ループでポーリングしすぎると止まる。
+  反映確認は公開サイトを直接 curl するほうが確実。
+- collection ブロックの `archive.link` も言語接頭辞なしで書く（英語では `/en/` が付く。確認済み）。
 - エイリアスは書いたとおりの絶対パスで出る（マルチホストでないので言語接頭辞は付かない）。英語は `/en/...` と書く。
 
 ## 保留・見送り
