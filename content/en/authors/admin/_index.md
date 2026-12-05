@@ -1,9 +1,9 @@
 ---
 # Display name
-title: 長谷川 翔一
+title: Shoichi Hasegawa
 
 # Name pronunciation (optional)
-name_pronunciation: Shoichi Hasegawa
+name_pronunciation: 長谷川 翔一
 
 # Full name (for SEO)
 first_name: Shoichi
