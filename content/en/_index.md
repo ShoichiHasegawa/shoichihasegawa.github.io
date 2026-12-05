@@ -38,7 +38,7 @@ sections:
         Hi! I'm <u><strong>Shoichi Hasegawa</strong></u>.  
         I'm interested in multimodal language understanding for domestic service robots.
         Currently, I'm conducting research on robots that support human life in the home, based on the framework of symbol emergence in robotics, by leveraging spatial semantic understanding technologies and large language models.
-        I'm a doctoral student at Ritsumeikan University and am involved in the <a href="https://avatar-ss.org/en/index.html">ISHIGURO Project (Moonshot Goal 1)</a>，<a href="https://en.ritsumei.ac.jp/research/r-giro/project/fourth/sato/">R-GIRO (Symbol Emergence Systems Science)</a>，<a href="https://xtech.nikkei.com/atcl/nxt/mag/rob/18/00003/00123/">HSRT-X (Matsuo Lab)</a>.
+        I'm a Senior Researcher at the Ritsumeikan Global Innovation Research Organization and am involved in the <a href="https://avatar-ss.org/en/index.html">ISHIGURO Project (Moonshot Goal 1)</a>，<a href="https://en.ritsumei.ac.jp/research/r-giro/project/fourth/sato/">R-GIRO (Symbol Emergence Systems Science)</a>，<a href="https://xtech.nikkei.com/atcl/nxt/mag/rob/18/00003/00123/">HSRT-X (Matsuo Lab)</a>.
         My goal is to realize a domestic service robot that interacts with humans like a member of the family—much like "Doraemon."
 
         <u><strong>Keywords</strong></u>:  
@@ -136,9 +136,15 @@ sections:
       subtitle: ''
       text: |
         ### 🏢 Employments
+        - Ritsumeikan Global Innovation Research Organization, Ritsumeikan University, Shiga.
+          - Senior Researcher (Oct. 2026 - Present)
+        - Graduate School of Informatics, Kyoto University, Kyoto.
+          - Assistant Technical Staff (May 2026 - Present)
+        - Ritsumeikan Global Innovation Research Organization, Ritsumeikan University, Shiga.
+          - Research Assistant (Jan. 2026 - Sep. 2026)
         - Research Organization of Science and Technology, Ritsumeikan University, Shiga.
-          - Research Assistant (Apr. 2023 - Present)
-        - Organization for Global Initiatives, Ritsumeikan University, Shiga.
+          - Research Assistant (Apr. 2023 - Dec. 2025)
+        - Ritsumeikan Global Innovation Research Organization, Ritsumeikan University, Shiga.
           - Research Assistant (Apr. 2022 - Mar. 2023)
         - OMRON Corporation, Kyoto.
           - Research Internship (Feb. 2021 - Mar. 2021)

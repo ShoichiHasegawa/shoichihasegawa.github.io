@@ -88,4 +88,5 @@ languages:
 
 ## 自己紹介
 
-立命館大学大学院 情報理工学研究科の博士課程に在籍し、[谷口忠大 教授](https://www.tanichu.com/)と[島田伸敬 教授](https://researchmap.jp/nobutakashimada)の指導を受けています。
+立命館グローバル・イノベーション研究機構の専門研究員です。京都大学 大学院情報学研究科の技術補佐員も兼務しています。
+2026年9月に立命館大学大学院 情報理工学研究科 博士後期課程を修了し、博士（工学）を取得しました（指導教員：[谷口忠大 教授](https://www.tanichu.com/)、[島田伸敬 教授](https://researchmap.jp/nobutakashimada)）。

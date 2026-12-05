@@ -20,14 +20,14 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Research Assistant
+role: Senior Researcher / Ph.D. (Engineering)
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
-  - name: Emergent Systems Laboratory@Ritsumeikan University
-    url: http://www.em.ci.ritsumei.ac.jp/jp/
-  - name: Interaction Laboratory@Ritsumeikan University 
-    url: https://www.i.ci.ritsumei.ac.jp/wp/
+  - name: Ritsumeikan Global Innovation Research Organization, Senior Researcher
+    url: https://en.ritsumei.ac.jp/research/r-giro/
+  - name: Kyoto University Graduate School of Informatics, Assistant Technical Staff
+    url: https://www.i.kyoto-u.ac.jp/en/
 
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
@@ -56,8 +56,8 @@ interests:
   - Foundation Models
 
 education:
-  - area: Ph.D. student in Information Science and Engineering
-    institution: Ritsumeikan University, Apr. 2022 - Present
+  - area: Ph.D. in Engineering (Information Science and Engineering)
+    institution: Ritsumeikan University, Apr. 2022 - Sep. 2026
   - area: "M.E. in Information Science and Engineering (GPA: 4.14/5.0)"
     institution: Ritsumeikan University, Apr. 2020 - Mar. 2022
   - area: "B.E. in Science and Engineering (GPA: 4.25/5.0)"
@@ -306,4 +306,5 @@ languages:
 
 ## About Me
 
-I am a Ph.D. student advised by [Prof. Tadahiro Taniguchi](https://www.tanichu.com/) and [Prof. Nobutaka Shimada](https://researchmap.jp/nobutakashimada) at [Ritsumeikan University](https://en.ritsumei.ac.jp/gsise/) in Japan.
+I am a Senior Researcher at the Ritsumeikan Global Innovation Research Organization, Ritsumeikan University, Japan, and also work as Assistant Technical Staff at the Graduate School of Informatics, Kyoto University.
+I received my Ph.D. in Engineering from [Ritsumeikan University](https://en.ritsumei.ac.jp/gsise/) in September 2026, advised by [Prof. Tadahiro Taniguchi](https://www.tanichu.com/) and [Prof. Nobutaka Shimada](https://researchmap.jp/nobutakashimada).
