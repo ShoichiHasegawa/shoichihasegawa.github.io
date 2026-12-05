@@ -1,0 +1,36 @@
+# shoichihasegawa.github.io — 作業メモ
+
+`/clear` 後はまずこのファイルを読み、「進捗ログ」と「次にやること」から再開する。
+作業が一段落したら、このファイルの進捗ログを更新すること。
+
+## サイト概要
+- Hugo Blox（Academic CV テンプレート）の個人サイト。GitHub Pages で公開。
+- 英語 `content/en/`、日本語 `content/ja/`。業績・イベント・投稿は `content/en/` に一元管理し、
+  `config/_default/module.yaml` のマウントで日本語側にも表示している。
+- 業績追加は `.claude/skills/add-publication` スキルを使う（`publications.bib` は使わない）。
+
+## ワークフロー（`.github/workflows/`）
+- `publish.yaml`：main への push でビルド＆デプロイ（即本番反映）。
+- `build-check.yml`：main 以外のブランチ / PR でビルドのみ。`::notice::` にページ数などを出力。
+
+## 運用ルール
+- この PC ではローカルで Hugo を実行できない。リスクのある変更はブランチで push し、
+  build-check の通過を確認してから main にマージする。
+- `publishDate` を JST の「今日」にしない（UTC ビルドで未来扱いになり非表示になる）。
+
+## 進捗ログ
+- Phase 1〜4（完了）：設定修正とデプロイ簡素化、デモコンテンツ削除、代表論文の登録、
+  `content/en` への移動と build-check 追加、日本語版追加（業績共通化）、英語トップの英語化。
+- Phase 5（保守）— 進行中
+  - [x] Step 1：不要ファイル削除（`updater-wip.yml`、`import-publications.yml`、`netlify.toml`）
+  - [ ] Step 2：README をこのサイト用の運用手順に書き換え
+  - [ ] Step 3：GitHub Actions の更新（`peaceiris/actions-hugo@v2`→v3、`actions-gh-pages@v3`→v4 など）。
+        ブランチで build-check 通過を確認してからマージ
+  - [ ] Step 4（任意）：Dependabot（github-actions）設定追加
+
+## 次にやること
+- Phase 5 Step 2（README 書き換え）。
+
+## 保留・見送り
+- Hugo 本体（0.136.5）やテーマ（blox-tailwind 0.3.1）の更新：表示崩れリスクがあるため Phase 5 では対象外。
+- `blox-plugin-netlify` モジュール（`module.yaml` / `go.mod`）は残置。外すならビルド確認が必要。
