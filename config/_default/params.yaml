@@ -14,8 +14,8 @@ marketing:
     site_type: Person
     local_business_type: ''
     org_name: ''
-    description: 'The highly-customizable Hugo Academic theme powered by Hugo Blox Builder. Easily create your personal academic website.'
-    twitter: 'GetResearchDev'
+    description: 'Shoichi Hasegawa is a Ph.D. student at Ritsumeikan University researching multimodal language understanding for domestic service robots, combining spatial semantic understanding, symbol emergence in robotics, and large language models.'
+    twitter: 'chikinpresi'
   analytics:
     google_analytics: ''
     baidu_tongji: ''
@@ -40,7 +40,7 @@ header:
 # Site footer
 footer:
   copyright:
-    notice: '© {year} Me. This work is licensed under {license}'
+    notice: '© {year} Shoichi Hasegawa. This work is licensed under {license}'
     license:
       enable: true
       allow_derivatives: false
