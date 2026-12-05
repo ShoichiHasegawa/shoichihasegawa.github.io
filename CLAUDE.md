@@ -23,13 +23,13 @@
   `content/en` への移動と build-check 追加、日本語版追加（業績共通化）、英語トップの英語化。
 - Phase 5（保守）— 進行中
   - [x] Step 1：不要ファイル削除（`updater-wip.yml`、`import-publications.yml`、`netlify.toml`）
-  - [ ] Step 2：README をこのサイト用の運用手順に書き換え
+  - [x] Step 2：README をこのサイト用の運用手順に書き換え
   - [ ] Step 3：GitHub Actions の更新（`peaceiris/actions-hugo@v2`→v3、`actions-gh-pages@v3`→v4 など）。
         ブランチで build-check 通過を確認してからマージ
   - [ ] Step 4（任意）：Dependabot（github-actions）設定追加
 
 ## 次にやること
-- Phase 5 Step 2（README 書き換え）。
+- Phase 5 Step 3（Actions 更新）。ブランチ作業 → build-check 確認 → マージ。
 
 ## 保留・見送り
 - Hugo 本体（0.136.5）やテーマ（blox-tailwind 0.3.1）の更新：表示崩れリスクがあるため Phase 5 では対象外。
