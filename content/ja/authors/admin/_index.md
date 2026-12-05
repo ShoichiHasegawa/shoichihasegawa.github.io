@@ -20,14 +20,14 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: リサーチアシスタント
+role: 専門研究員 / 博士（工学）
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
-  - name: 立命館大学 創発システム研究室
-    url: http://www.em.ci.ritsumei.ac.jp/jp/
-  - name: 立命館大学 インタラクション研究室
-    url: https://www.i.ci.ritsumei.ac.jp/wp/
+  - name: 立命館グローバル・イノベーション研究機構 専門研究員
+    url: https://www.ritsumei.ac.jp/rgiro/
+  - name: 京都大学 大学院情報学研究科 技術補佐員
+    url: https://www.i.kyoto-u.ac.jp/
 
 # Social network links
 profiles:
@@ -55,8 +55,8 @@ interests:
   - 基盤モデル
 
 education:
-  - area: 情報理工学研究科 博士課程後期課程
-    institution: 立命館大学大学院, 2022年4月 - 現在
+  - area: 情報理工学研究科 博士課程後期課程 修了 博士（工学）
+    institution: 立命館大学大学院, 2022年4月 - 2026年9月
   - area: "情報理工学研究科 博士課程前期課程 修了 (GPA: 4.14/5.0)"
     institution: 立命館大学大学院, 2020年4月 - 2022年3月
   - area: "理工学部 卒業 (GPA: 4.25/5.0)"

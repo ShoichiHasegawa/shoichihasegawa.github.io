@@ -32,19 +32,31 @@ sections:
           parallax: false
   - block: markdown
     content:
-      title: '📚 研究内容'
+      title: '📚 研究について'
       subtitle: ''
       text: |-
         <u><strong>長谷川翔一</strong></u>と申します．  
         私は家庭用サービスロボットにおけるマルチモーダル言語理解に関心を持っています．
         現在は記号創発ロボティクスの枠組みに基づき、空間の意味理解技術と大規模言語モデルの知識を活用しながら、家庭内で人間の生活を支援するロボットの研究に取り組んでいます．
-        立命館大学の博士課程に在籍し、<a href="https://avatar-ss.org/">石黒浩ムーンショット</a>，<a href="https://www.ritsumei.ac.jp/rgiro/project/fourth/sato/">R-GIRO (記号創発システム科学創成)</a>，<a href="https://xtech.nikkei.com/atcl/nxt/mag/rob/18/00003/00123/">HSRT-X (東京大学松尾研主導)</a>に参画しています．
+        立命館グローバル・イノベーション研究機構の専門研究員として、<a href="https://avatar-ss.org/">石黒浩ムーンショット</a>，<a href="https://www.ritsumei.ac.jp/rgiro/project/fourth/sato/">R-GIRO (記号創発システム科学創成)</a>，<a href="https://xtech.nikkei.com/atcl/nxt/mag/rob/18/00003/00123/">HSRT-X (東京大学松尾研主導)</a>に参画しています．
         最終的には、「家族の一員のように人と関わる家庭用サービスロボット（ドラえもん）」の実現を目指しています．
 
         <u><strong>キーワード</strong></u>:  
         家庭用サービスロボット，マルチモーダル言語理解，確率的生成モデル，  
         基盤モデル，記号創発ロボティクス
 
+    design:
+      columns: '1'
+  - block: markdown
+    id: activities
+    content:
+      title: '🤝 学外活動'
+      subtitle: ''
+      text: |-
+        - **[OIT-RITS](https://sites.google.com/em.ci.ritsumei.ac.jp/oit-rits-wrs2020/%E3%83%9B%E3%83%BC%E3%83%A0?authuser=0)**：
+          大阪工業大学と立命館大学の合同チームです。RoboCup@Home をはじめとするサービスロボット競技会に出場しています。
+        - **[RPATH](https://web.rpath-org.workers.dev/ja/)**：
+          立命館大学発の Physical AI コミュニティで、代表を務めています。LT会・論文輪読会・実機ハンズオン・ロボット開発プロジェクトを通じて、所属や学年を問わず動くものづくりに取り組んでいます。
     design:
       columns: '1'
   # - block: markdown
@@ -73,13 +85,13 @@ sections:
   - block: collection
     id: news
     content:
-      title:  '🚀 最近のニュース'
+      title:  '🚀 お知らせ'
       subtitle: ''
       text: ''
       # Page type to display. E.g. post, talk, publication...
       page_type: post
       # Choose how many pages you would like to display (0 = all pages)
-      count: 5
+      count: 3
       # Filter on criteria
       filters:
         author: ""
@@ -93,17 +105,56 @@ sections:
       offset: 0
       # Page order: descending (desc) or ascending (asc) date.
       order: desc
+      archive:
+        enable: true
+        text: すべてのお知らせ
     design:
       # Choose a layout view
       view: date-title-summary
       # Reduce spacing
       spacing:
         padding: [0, 0, 0, 0]
-    
+
+  - block: collection
+    id: research
+    content:
+      title: '🔬 主な研究テーマ'
+      subtitle: ''
+      text: ''
+      count: 0
+      filters:
+        folders:
+          - research
+      order: desc
+      archive:
+        enable: true
+        text: 研究テーマの詳細
+    design:
+      view: card
+      columns: '1'
+
+  - block: collection
+    id: projects
+    content:
+      title: '🧩 研究プロジェクト'
+      subtitle: ''
+      text: ''
+      count: 0
+      filters:
+        folders:
+          - projects
+      order: desc
+      archive:
+        enable: true
+        text: 研究プロジェクトの詳細
+    design:
+      view: card
+      columns: '1'
+
   - block: collection
     id: publications
     content:
-      title: '📜 代表論文'
+      title: '📜 主要論文'
       subtitle: ''
       text: |
         全業績は <a href="https://scholar.google.com/citations?user=KPxSCJUAAAAJ&hl=ja">Google Scholar</a> と <a href="https://researchmap.jp/shoichi_hasegawa">Researchmap</a> をご覧ください．
@@ -113,6 +164,10 @@ sections:
           - publication
         featured_only: true
       order: desc
+      archive:
+        enable: true
+        link: /publications/
+        text: 業績詳細を見る
     design:
       view: citation
       columns: '1'
@@ -128,95 +183,6 @@ sections:
   #     spacing:
   #       # Customize the section spacing. Order is top, right, bottom, left.
   #       padding: ['80px', '0px', '20px', '0px']
-  - block: markdown
-    id: experience
-    content:
-      title: '職歴'
-      subtitle: ''
-      text: |
-        ### 🏢 職歴
-        - 立命館大学総合科学技術研究機構, 滋賀
-          - リサーチアシスタント (2023年4月 - 現在)
-        - 立命館大学グローバルイノベーション機構, 滋賀
-          - リサーチアシスタント (2022年4月 - 2023年3月)
-        - オムロン株式会社, 京都
-          - 研究インターンシップ (2021年2月 - 2021年3月)
-    
-    design:
-      columns: '1'
-      spacing:
-        # Customize the section spacing. Order is top, right, bottom, left.
-        padding: ['80px', '0px', '20px', '0px']
-  
-  - block: markdown
-    id: prize
-    content:
-      title: '🏆 主な受賞'
-      subtitle: ''
-      text: |
-        1. <div style="font-size: 0.8em"><a href="http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1991096/">Best Paper Award (IRC 2024)</a>, <strong>💰500 USD</strong>, 2024年12月</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/ru_gr/g-career/news/detail/?id=44">2024年度 立命館大学大学院リサーチプロポーザルコンテスト 優秀賞</a>, <strong>💰2万円</strong>, 2024年10月</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ieeesmc.org/about-smcs/awards/franklin-v-taylor-memorial-award/">Best Paper Award (SMC 2024)</a>, <strong>💰500 USD</strong>, 2024年10月</div>
-        1. <div style="font-size: 0.8em"><a href="https://robogaku.jp/news/2024/award2024/ac-kengi.html">日本ロボット学会 第5回 優秀研究・技術賞</a>, 2024年9月</div>
-        1. <div style="font-size: 0.8em"><a href="http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1646957/">計測自動制御学会 関西支部 奨励賞</a>, <strong>💰2万円</strong>, 2024年1月</div>
-        1. <div style="font-size: 0.8em"><a href="http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1593684/">第4回とめ研究所若手研究者懸賞論文 優秀賞</a>, <strong>💰10万円</strong>, 2023年11月</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/data.jsp?database=R109gcNews&id=328">2023年度 立命館大学大学院リサーチプロポーザルコンテスト 大賞</a>, <strong>💰5万円</strong>, 2023年11月</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/news/detail/?id=3079">優勝 (RoboCup Japan Open 2022 @Home DSPL Technical Challenge)</a>, 2023年3月</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/news/detail/?id=3011">Best Paper Award (SII 2023)</a>, <strong>💰1000 USD</strong>, 2023年1月</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/news/detail/?id=3011">SICE International Young Authors Award (SII 2023)</a>, <strong>💰1000 USD</strong>, 2023年1月</div>
-        1. <div style="font-size: 0.8em"><a href="http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1266730/">SCREEN賞 (京都クオリアフォーラム2022 博士キャリアメッセ KYOTO)</a>, 2022年11月</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/news/detail/?id=2328">WRS実行委員長賞 (World Robot Summit 2020 Service Category Partner Robot Challenge (Real Space))</a>, 2021年9月</div>
-        1. <div style="font-size: 0.8em"><a href="https://rits-kiyukai.com/%E6%A9%9F%E5%8F%8B%E4%BC%9A%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E7%89%88%E7%AC%AC98%E5%9B%9E%E2%91%A1%E3%80%8C2019%E5%B9%B4%E5%BA%A6%E6%A9%9F%E5%8F%8B%E4%BC%9A/">立命館大学機友会 機友会賞</a>, 2020年3月</div>
-
-            
-    design:
-      columns: '1'
-      spacing:
-        # Customize the section spacing. Order is top, right, bottom, left.
-        padding: ['80px', '0px', '20px', '0px']
-
-  - block: markdown
-    id: fellowships
-    content:
-      title: '🎓 フェローシップ・奨学金'
-      subtitle: ''
-      text: |
-        ### フェローシップ
-        1. <div style="font-size: 0.8em"><a href="">立命館先進研究アカデミー学生フェローシッププログラム（RARA×SPRING）(国立研究開発法人科学技術振興機構(JST) 次世代研究者挑戦的研究プログラム)</a>, <strong>💰月額18万円</strong>, 2024年4月 - 2025年3月</div>
-        1. <div style="font-size: 0.8em"><a href="">立命館大学NEXTフェローシップ・プログラム (文部科学省 科学技術イノベーション創出に向けた大学フェローシップ創設事業)</a>, <strong>💰月額18万円</strong>, 2022年4月 - 2024年3月</div>
-
-        ### 奨学金
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/ru_gr/g-career/fellow/doctor/article.html/?id=2">2024年度 立命館大学大学院 博士課程後期課程研究奨励奨学金B (学費半額免除)</a>, <strong>💰25万円</strong>, 2024年7月</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/ru_gr/g-career/fellow/master/article.html/?id=48">2021年度 立命館大学大学院 2年次対象成績優秀者奨学金 (在学者数上位25%)</a>, <strong>💰45万円</strong>, 2021年5月</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/ru_gr/g-career/fellow/master/article.html/?id=50">2020年度 立命館大学大学院 1年次対象成績優秀者奨学金 (入学者数上位25%)</a>, <strong>💰45万円</strong>, 2020年5月</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/scholarship/curriculum/#curriculum01">2018年度秋学期 西園寺記念奨学金 (成績優秀者枠 上位2%)</a>, <strong>💰30万円</strong>, 2018年10月</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/scholarship/curriculum/#curriculum01">2016年度 西園寺記念奨学金（成績優秀者枠 上位2%)</a>, <strong>💰30万円</strong>, 2017年4月</div>
-    design:
-      columns: '1'
-      # background:
-      #   color: 'gray'
-      # TODO:
-      spacing:
-        # Customize the section spacing. Order is top, right, bottom, left.
-        padding: ['80px', '0px', '20px', '0px']
-  - block: resume-skills
-    id: skills
-    content:
-      title: 💻 スキル・資格
-      username: admin
-    design:
-      show_skill_percentage: false
-      spacing:
-        # Customize the section spacing. Order is top, right, bottom, left.
-        padding: ['80px', '0px', '40px', '0px']
-  - block: resume-languages
-    content:
-      title: 💬 言語
-      username: admin
-    design:
-      spacing:
-        # Customize the section spacing. Order is top, right, bottom, left.
-        padding: ['10px', '0px', '20px', '0px']
   # - block: markdown
   #   content:
   #     title: '📰 Misc'
