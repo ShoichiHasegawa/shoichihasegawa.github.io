@@ -1,7 +1,9 @@
 ---
-title: '経歴'
+title: 'About me'
 date: 2023-10-24
 type: landing
+aliases:
+  - /ja/experience/
 
 design:
   spacing: '5rem'
