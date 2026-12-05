@@ -24,12 +24,13 @@
 - Phase 5（保守）— 進行中
   - [x] Step 1：不要ファイル削除（`updater-wip.yml`、`import-publications.yml`、`netlify.toml`）
   - [x] Step 2：README をこのサイト用の運用手順に書き換え
-  - [ ] Step 3：GitHub Actions の更新（`peaceiris/actions-hugo@v2`→v3、`actions-gh-pages@v3`→v4 など）。
-        ブランチで build-check 通過を確認してからマージ
+  - [x] Step 3：GitHub Actions の更新（`actions/checkout@v4`→v7、`peaceiris/actions-hugo@v2`→v3、
+        `actions-gh-pages@v3`→v4）。build-check のページ数は変わらず、Node 20 非推奨の警告も解消。
+        main のデプロイも成功（2026-12-06）
   - [ ] Step 4（任意）：Dependabot（github-actions）設定追加
 
 ## 次にやること
-- Phase 5 Step 3（Actions 更新）。ブランチ作業 → build-check 確認 → マージ。
+- Phase 5 Step 4（任意）：Dependabot（github-actions）設定追加。
 
 ## 保留・見送り
 - Hugo 本体（0.136.5）やテーマ（blox-tailwind 0.3.1）の更新：表示崩れリスクがあるため Phase 5 では対象外。
