@@ -34,6 +34,9 @@
   - [x] 段階2：日本語ホームを組み替え（研究について → 学外活動（OIT-RITS, RPATH）→ お知らせ →
         主な研究テーマ → 研究プロジェクト → 主要論文）。About me を researchmap に基づき詳細化。
         所属を R-GIRO 専門研究員（2026年10月〜）・京大情報学 技術補佐員（兼業）・博士（工学）に更新（英語側も）
+  - [x] トップを日本語に変更（`defaultContentLanguage: ja`、英語は `/en/`）。日本語メニューの URL は
+        言語接頭辞なしで書く（テーマが relLangURL で付ける）。`disableAliases: false` にして
+        `/ja/`・`/ja/about/`・`/experience/` などの旧 URL をリダイレクト（公開サイトで確認済み）
   - [ ] 段階3：研究テーマの中身（ユーザーから受領待ち。今は「研究テーマ1/2（仮）」）
   - [ ] 段階4：業績詳細（A案：種類別の文章リストを `content/ja/publications.md` に）
   - [ ] 段階5：リソースの中身（今は仮）
@@ -44,6 +47,8 @@
 
 ## メモ
 - この PC には Python / Node が無い。ファイル加工は Edit ツールか Perl を使う。
+- build-check の notice の `ja=` / `ja_pub` / `ja_papers` は旧配置（日本語が `/ja/`）前提の集計。
+  今は `total` と `en_papers`（= ルートのホームに出る論文数）を見る。必要なら集計式を直す。
 - build-check の notice は GitHub API（公開リポジトリなので認証不要）で取れる：
   `actions/runs?head_sha=...` → `runs/{id}/jobs` → `check-runs/{job_id}/annotations`。
 
