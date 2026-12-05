@@ -23,3 +23,20 @@ mounts:
     target: layouts
   - source: assets
     target: assets
+  # Content per language. Publications, events and news are kept once in
+  # content/en/ and also mounted into Japanese so they are not duplicated.
+  - source: content/en
+    target: content
+    lang: en
+  - source: content/ja
+    target: content
+    lang: ja
+  - source: content/en/publication
+    target: content/publication
+    lang: ja
+  - source: content/en/event
+    target: content/event
+    lang: ja
+  - source: content/en/post
+    target: content/post
+    lang: ja

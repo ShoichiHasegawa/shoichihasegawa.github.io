@@ -1,22 +1,42 @@
 # Languages
 #   Create a section for each of your site's languages.
 #   Documentation: https://docs.hugoblox.com/reference/language/
+#   English is served at `/`, Japanese at `/ja/`.
+#   Publications, events and news live only in content/en/ and are shared
+#   with Japanese through the content mounts in module.yaml.
 
 # Default language
 en:
   languageCode: en-us
-  # Uncomment for multi-lingual sites, and move English content into `en` sub-folder.
+  languageName: English
+  weight: 1
   contentDir: content/en
 
-# Uncomment the lines below to configure your website in a second language.
-#zh:
-#  languageCode: zh-Hans
-#  contentDir: content/zh
-#  title: Chinese website title...
-#  params:
-#    description: Site description in Chinese...
-#  menu:
-#    main:
-#      - name: 传
-#        url: '#about'
-#        weight: 1
+ja:
+  languageCode: ja
+  languageName: 日本語
+  weight: 2
+  contentDir: content/ja
+  title: 長谷川 翔一
+  params:
+    marketing:
+      seo:
+        description: '長谷川翔一は立命館大学大学院の博士課程に在籍し、家庭用サービスロボットのためのマルチモーダル言語理解を、空間の意味理解・記号創発ロボティクス・大規模言語モデルを組み合わせて研究しています。'
+    header:
+      navbar:
+        logo:
+          text: "長谷川 翔一"
+  menus:
+    main:
+      - name: プロフィール
+        url: /ja/
+        weight: 10
+      - name: 論文
+        url: /ja/#publications
+        weight: 11
+      - name: ニュース
+        url: /ja/#news
+        weight: 13
+      - name: 経歴
+        url: /ja/experience/
+        weight: 20

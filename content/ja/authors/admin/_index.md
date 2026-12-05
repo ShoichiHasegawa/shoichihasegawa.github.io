@@ -1,0 +1,91 @@
+---
+# Display name
+title: 長谷川 翔一
+
+# Name pronunciation (optional)
+name_pronunciation: はせがわ しょういち
+
+# Full name (for SEO)
+first_name: 翔一
+last_name: 長谷川
+
+# Status emoji
+status:
+  icon: ☕️
+
+# Is this the primary user of the site?
+superuser: true
+
+# Highlight the author in author lists? (true/false)
+highlight_name: true
+
+# Role/position/tagline
+role: リサーチアシスタント
+
+# Organizations/Affiliations to display in Biography blox
+organizations:
+  - name: 立命館大学 創発システム研究室
+    url: http://www.em.ci.ritsumei.ac.jp/jp/
+  - name: 立命館大学 インタラクション研究室
+    url: https://www.i.ci.ritsumei.ac.jp/wp/
+
+# Social network links
+profiles:
+  - icon: at-symbol
+    url: 'mailto:hasegawa.shoichi@em.ci.ritsumei.ac.jp'
+    label: メールを送る
+  - icon: brands/x
+    url: https://x.com/chikinpresi
+  - icon: brands/facebook
+    url: https://www.facebook.com/profile.php?id=100022703733674&locale=ja_JP
+  - icon: brands/github
+    url: https://github.com/Shoichi-Hasegawa0628
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/shoichi-hasegawa-044219232/
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?hl=en&authuser=4&user=KPxSCJUAAAAJ
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0001-9080-902X
+
+interests:
+  - 知能ロボティクス
+  - サービスロボット
+  - マルチモーダル言語理解
+  - 記号創発ロボティクス
+  - 基盤モデル
+
+education:
+  - area: 情報理工学研究科 博士課程後期課程
+    institution: 立命館大学大学院, 2022年4月 - 現在
+  - area: "情報理工学研究科 博士課程前期課程 修了 (GPA: 4.14/5.0)"
+    institution: 立命館大学大学院, 2020年4月 - 2022年3月
+  - area: "理工学部 卒業 (GPA: 4.25/5.0)"
+    institution: 立命館大学, 2016年4月 - 2020年3月
+
+# Skills
+skills:
+  - name: 技術スキル
+    items:
+      - name: プログラミング
+        description: 'Python, C, MATLAB'
+      - name: ソフトウェア
+        description: 'ROS1/2, Git/GitHub/GitLab, Docker, Gazebo, RViz'
+      - name: OS
+        description: 'Linux (Ubuntu), Windows'
+      - name: 機械加工
+        description: '旋盤, フライス盤, CNCフライス盤, ボール盤, 3Dプリンタ, レーザー加工機, CAD, CAM'
+
+  - name: 資格
+    color: '#eeac02'
+    color_border: '#f0bf23'
+    items:
+      - name: 普通自動車運転免許
+
+languages:
+  - name: 日本語
+  - name: 英語
+---
+
+## 自己紹介
+
+立命館大学大学院 情報理工学研究科の博士課程に在籍し、[谷口忠大 教授](https://www.tanichu.com/)と[島田伸敬 教授](https://researchmap.jp/nobutakashimada)の指導を受けています。

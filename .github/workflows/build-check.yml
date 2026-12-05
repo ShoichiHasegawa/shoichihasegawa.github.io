@@ -30,5 +30,6 @@ jobs:
 
       - name: Summarize output
         run: |
-          echo "pages: $(find public -name index.html | wc -l)"
+          echo "::notice title=pages::total=$(find public -name index.html | wc -l) ja=$(find public/ja -name index.html 2>/dev/null | wc -l) en_pub=$(ls -d public/publication/*/ 2>/dev/null | wc -l) ja_pub=$(ls -d public/ja/publication/*/ 2>/dev/null | wc -l)"
           ls public
+          echo "::notice title=homepage::en_papers=$(grep -o 'href=/publication/[a-z0-9-]*/' public/index.html | sort -u | wc -l) ja_papers=$(grep -o 'href=/ja/publication/[a-z0-9-]*/' public/ja/index.html 2>/dev/null | sort -u | wc -l) lang_links=$(grep -o 'hreflang=[a-z-]*' public/index.html | sort -u | tr '\n' ' ')"
