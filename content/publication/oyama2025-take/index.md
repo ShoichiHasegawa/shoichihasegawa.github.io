@@ -1,0 +1,38 @@
+---
+title: "Take That for Me: Multimodal Exophora Resolution with Interactive Questioning for Ambiguous Out-of-View Instructions"
+authors:
+  - A. Oyama
+  - admin
+  - A. Taniguchi
+  - Y. Hagiwara
+  - T. Taniguchi
+author_notes:
+  - ""
+  - "Corresponding author"
+date: "2025-08-01T00:00:00Z"
+doi: ""
+publishDate: "2026-12-06T00:00:00Z"
+publication_types: ["paper-conference"]
+publication: "*IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)*, Netherlands"
+publication_short: "RO-MAN 2025"
+abstract: ""
+summary: ""
+tags:
+  - Exophora Resolution
+featured: true
+url_pdf: ""
+url_code: ""
+url_arxiv: ""
+url_project: "https://emergentsystemlabstudent.github.io/MIEL/"
+url_slides: ""
+url_source: ""
+url_dataset: ""
+url_poster: ""
+url_video: ""
+image:
+  caption: ""
+  focal_point: ""
+  preview_only: false
+projects: []
+slides: ""
+---

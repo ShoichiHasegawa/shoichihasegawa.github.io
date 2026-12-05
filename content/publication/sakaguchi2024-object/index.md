@@ -1,0 +1,39 @@
+---
+title: "Object Instance Retrieval in Assistive Robotics: Leveraging Fine-Tuned SimSiam with Multi-View Images Based on 3D Semantic Map"
+authors:
+  - T. Sakaguchi
+  - A. Taniguchi
+  - Y. Hagiwara
+  - L. El Hafi
+  - admin
+  - T. Taniguchi
+author_notes:
+  - ""
+  - "Corresponding author"
+date: "2024-10-01T00:00:00Z"
+doi: ""
+publishDate: "2026-12-06T00:00:00Z"
+publication_types: ["paper-conference"]
+publication: "*IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*, Abu Dhabi"
+publication_short: "IROS 2024"
+abstract: ""
+summary: ""
+tags:
+  - Instance Specific Image-Goal Navigation with Self-Supervised Learning
+featured: true
+url_pdf: ""
+url_code: "https://github.com/EmergentSystemLabStudent/MultiViewRetrieve"
+url_arxiv: ""
+url_project: "https://emergentsystemlabstudent.github.io/MultiViewRetrieve/"
+url_slides: ""
+url_source: "https://ieeexplore.ieee.org/abstract/document/10802697"
+url_dataset: ""
+url_poster: ""
+url_video: ""
+image:
+  caption: ""
+  focal_point: ""
+  preview_only: false
+projects: []
+slides: ""
+---
