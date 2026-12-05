@@ -1,7 +1,9 @@
 ---
-title: 'Experience'
+title: 'About me'
 date: 2023-10-24
 type: landing
+aliases:
+  - /en/experience/
 
 design:
   spacing: '5rem'
