@@ -48,6 +48,18 @@ sections:
 
     design:
       columns: '1'
+  - block: markdown
+    id: activities
+    content:
+      title: '🤝 Outside Activities'
+      subtitle: ''
+      text: |-
+        - **[OIT-RITS](https://sites.google.com/em.ci.ritsumei.ac.jp/oit-rits-wrs2020/%E3%83%9B%E3%83%BC%E3%83%A0?authuser=0)**:
+          A joint team of Osaka Institute of Technology and Ritsumeikan University that competes in service robot competitions such as RoboCup@Home.
+        - **[RPATH](https://web.rpath-org.workers.dev/en/)**:
+          A Physical AI community founded at Ritsumeikan University, which I lead. Through lightning talks, paper reading groups, hands-on sessions with real robots and robot development projects, members build things that move, regardless of affiliation or year.
+    design:
+      columns: '1'
   # - block: markdown
   #   id: publications
   #   content:
@@ -80,7 +92,7 @@ sections:
       # Page type to display. E.g. post, talk, publication...
       page_type: post
       # Choose how many pages you would like to display (0 = all pages)
-      count: 5
+      count: 3
       # Filter on criteria
       filters:
         author: ""
@@ -94,13 +106,52 @@ sections:
       offset: 0
       # Page order: descending (desc) or ascending (asc) date.
       order: desc
+      archive:
+        enable: true
+        text: All news
     design:
       # Choose a layout view
       view: date-title-summary
       # Reduce spacing
       spacing:
         padding: [0, 0, 0, 0]
-    
+
+  - block: collection
+    id: research
+    content:
+      title: '🔬 Research Themes'
+      subtitle: ''
+      text: ''
+      count: 0
+      filters:
+        folders:
+          - research
+      order: desc
+      archive:
+        enable: true
+        text: More on research themes
+    design:
+      view: card
+      columns: '1'
+
+  - block: collection
+    id: projects
+    content:
+      title: '🧩 Research Projects'
+      subtitle: ''
+      text: ''
+      count: 0
+      filters:
+        folders:
+          - projects
+      order: desc
+      archive:
+        enable: true
+        text: More on research projects
+    design:
+      view: card
+      columns: '1'
+
   - block: collection
     id: publications
     content:
@@ -114,6 +165,10 @@ sections:
           - publication
         featured_only: true
       order: desc
+      archive:
+        enable: true
+        link: /publications/
+        text: See all publications
     design:
       view: citation
       columns: '1'
@@ -129,101 +184,6 @@ sections:
   #     spacing:
   #       # Customize the section spacing. Order is top, right, bottom, left.
   #       padding: ['80px', '0px', '20px', '0px']
-  - block: markdown
-    id: experience
-    content:
-      title: 'Experience'
-      subtitle: ''
-      text: |
-        ### 🏢 Employments
-        - Ritsumeikan Global Innovation Research Organization, Ritsumeikan University, Shiga.
-          - Senior Researcher (Oct. 2026 - Present)
-        - Graduate School of Informatics, Kyoto University, Kyoto.
-          - Assistant Technical Staff (May 2026 - Present)
-        - Ritsumeikan Global Innovation Research Organization, Ritsumeikan University, Shiga.
-          - Research Assistant (Jan. 2026 - Sep. 2026)
-        - Research Organization of Science and Technology, Ritsumeikan University, Shiga.
-          - Research Assistant (Apr. 2023 - Dec. 2025)
-        - Ritsumeikan Global Innovation Research Organization, Ritsumeikan University, Shiga.
-          - Research Assistant (Apr. 2022 - Mar. 2023)
-        - OMRON Corporation, Kyoto.
-          - Research Internship (Feb. 2021 - Mar. 2021)
-    
-    design:
-      columns: '1'
-      spacing:
-        # Customize the section spacing. Order is top, right, bottom, left.
-        padding: ['80px', '0px', '20px', '0px']
-  
-  - block: markdown
-    id: prize
-    content:
-      title: '🏆 Representative Awards'
-      subtitle: ''
-      text: |
-        1. <div style="font-size: 0.8em"><a href="http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1991096/">Best Paper Award (IRC 2024)</a>, <strong>💰500 USD</strong>, Dec. 2024.</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/ru_gr/g-career/news/detail/?id=44">Excellence Award, Ritsumeikan University Graduate School Research Proposal Contest 2024</a>, <strong>💰20K JPY</strong>, Oct. 2024.</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ieeesmc.org/about-smcs/awards/franklin-v-taylor-memorial-award/">Best Paper Award (SMC 2024)</a>, <strong>💰500 USD</strong>, Oct. 2024.</div>
-        1. <div style="font-size: 0.8em"><a href="https://robogaku.jp/news/2024/award2024/ac-kengi.html">5th Outstanding Research and Technology Award, The Robotics Society of Japan (RSJ)</a>, Sep. 2024.</div>
-        1. <div style="font-size: 0.8em"><a href="http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1646957/">Encouragement Award, SICE Kansai Chapter</a>, <strong>💰20K JPY</strong>, Jan. 2024.</div>
-        1. <div style="font-size: 0.8em"><a href="http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1593684/">Excellence Award, 4th Tome R&D Young Researcher Paper Prize</a>, <strong>💰100K JPY</strong>, Nov. 2023.</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/data.jsp?database=R109gcNews&id=328">Grand Prize, Ritsumeikan University Graduate School Research Proposal Contest 2023</a>, <strong>💰50K JPY</strong>, Nov. 2023.</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/news/detail/?id=3079">1st Place, RoboCup Japan Open 2022 @Home DSPL Technical Challenge</a>, Mar. 2023.</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/news/detail/?id=3011">Best Paper Award (SII 2023)</a>, <strong>💰1000 USD</strong>, Jan. 2023.</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/news/detail/?id=3011">SICE International Young Authors Award (SII 2023)</a>, <strong>💰1000 USD</strong>, Jan. 2023.</div>
-        1. <div style="font-size: 0.8em"><a href="http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1266730/">SCREEN Award, Kyoto Qualia Forum 2022 Doctoral Career Messe KYOTO</a>, Nov. 2022.</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/news/detail/?id=2328">WRS Executive Committee Chair's Award, World Robot Summit 2020 Service Category Partner Robot Challenge (Real Space)</a>, Sep. 2021.</div>
-        1. <div style="font-size: 0.8em"><a href="https://rits-kiyukai.com/%E6%A9%9F%E5%8F%8B%E4%BC%9A%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E7%89%88%E7%AC%AC98%E5%9B%9E%E2%91%A1%E3%80%8C2019%E5%B9%B4%E5%BA%A6%E6%A9%9F%E5%8F%8B%E4%BC%9A/">Kiyukai Award, Ritsumeikan University Kiyukai (Mechanical Engineering and Robotics Alumni Association)</a>, Mar. 2020.</div>
-
-            
-    design:
-      columns: '1'
-      spacing:
-        # Customize the section spacing. Order is top, right, bottom, left.
-        padding: ['80px', '0px', '20px', '0px']
-
-  - block: markdown
-    id: fellowships
-    content:
-      title: '🎓 Fellowships & Scholarships'
-      subtitle: ''
-      text: |
-        ### Fellowships
-        1. <div style="font-size: 0.8em">Ritsumeikan Advanced Research Academy (RARA) Student Fellowship Program (RARA×SPRING) (JST Support for Pioneering Research Initiated by the Next Generation), <strong>💰180K JPY/month</strong>, Apr. 2024 - Mar. 2025.</div>
-        1. <div style="font-size: 0.8em">Ritsumeikan University NEXT Fellowship Program (MEXT Fellowship Program for Science and Technology Innovation), <strong>💰180K JPY/month</strong>, Apr. 2022 - Mar. 2024.</div>
-
-        ### Scholarships
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/ru_gr/g-career/fellow/doctor/article.html/?id=2">Ritsumeikan University Graduate School Doctoral Research Encouragement Scholarship B 2024 (half tuition waiver)</a>, <strong>💰250K JPY</strong>, Jul. 2024.</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/ru_gr/g-career/fellow/master/article.html/?id=48">Ritsumeikan University Graduate School Academic Excellence Scholarship for Second-Year Students 2021 (top 25%)</a>, <strong>💰450K JPY</strong>, May. 2021.</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/ru_gr/g-career/fellow/master/article.html/?id=50">Ritsumeikan University Graduate School Academic Excellence Scholarship for First-Year Students 2020 (top 25% of entrants)</a>, <strong>💰450K JPY</strong>, May. 2020.</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/scholarship/curriculum/#curriculum01">Saionji Memorial Scholarship, Fall 2018 (Academic Excellence, top 2%)</a>, <strong>💰300K JPY</strong>, Oct. 2018.</div>
-        1. <div style="font-size: 0.8em"><a href="https://www.ritsumei.ac.jp/scholarship/curriculum/#curriculum01">Saionji Memorial Scholarship, 2016 (Academic Excellence, top 2%)</a>, <strong>💰300K JPY</strong>, Apr. 2017.</div>
-    design:
-      columns: '1'
-      # background:
-      #   color: 'gray'
-      # TODO:
-      spacing:
-        # Customize the section spacing. Order is top, right, bottom, left.
-        padding: ['80px', '0px', '20px', '0px']
-  - block: resume-skills
-    id: skills
-    content:
-      title: 💻 Skills & Certifications
-      username: admin
-    design:
-      show_skill_percentage: false
-      spacing:
-        # Customize the section spacing. Order is top, right, bottom, left.
-        padding: ['80px', '0px', '40px', '0px']
-  - block: resume-languages
-    content:
-      title: 💬 Languages
-      username: admin
-    design:
-      spacing:
-        # Customize the section spacing. Order is top, right, bottom, left.
-        padding: ['10px', '0px', '20px', '0px']
   # - block: markdown
   #   content:
   #     title: '📰 Misc'
