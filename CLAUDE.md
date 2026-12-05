@@ -27,10 +27,25 @@
   - [x] Step 3：GitHub Actions の更新（`actions/checkout@v4`→v7、`peaceiris/actions-hugo@v2`→v3、
         `actions-gh-pages@v3`→v4）。build-check のページ数は変わらず、Node 20 非推奨の警告も解消。
         main のデプロイも成功（2026-12-06）
-  - [ ] Step 4（任意）：Dependabot（github-actions）設定追加
+  - [-] Step 4（任意）：Dependabot（github-actions）設定追加 → 今は不要と判断（2026-12-06）
+- Phase 6（サイト構成の刷新、参考：takatohorii.jp / mertcookimg.github.io）— 進行中。日本語を先行
+  - [x] 段階1：日本語ページの骨組みとメニュー（About me / 研究テーマ / 研究プロジェクト / 業績詳細 /
+        リソース / Link）。`experience.md` → `about.md`（`/ja/experience/` は alias）
+  - [x] 段階2：日本語ホームを組み替え（研究について → 学外活動（OIT-RITS, RPATH）→ お知らせ →
+        主な研究テーマ → 研究プロジェクト → 主要論文）。About me を researchmap に基づき詳細化。
+        所属を R-GIRO 専門研究員（2026年10月〜）・京大情報学 技術補佐員（兼業）・博士（工学）に更新（英語側も）
+  - [ ] 段階3：研究テーマの中身（ユーザーから受領待ち。今は「研究テーマ1/2（仮）」）
+  - [ ] 段階4：業績詳細（A案：種類別の文章リストを `content/ja/publications.md` に）
+  - [ ] 段階5：リソースの中身（今は仮）
+  - [ ] 英語版に同じ構成を作る
 
 ## 次にやること
-- Phase 5 Step 4（任意）：Dependabot（github-actions）設定追加。
+- Phase 6 段階3（研究テーマ）：ユーザーから中身を受け取ってから。先に段階4（業績詳細）でも可。
+
+## メモ
+- この PC には Python / Node が無い。ファイル加工は Edit ツールか Perl を使う。
+- build-check の notice は GitHub API（公開リポジトリなので認証不要）で取れる：
+  `actions/runs?head_sha=...` → `runs/{id}/jobs` → `check-runs/{job_id}/annotations`。
 
 ## 保留・見送り
 - Hugo 本体（0.136.5）やテーマ（blox-tailwind 0.3.1）の更新：表示崩れリスクがあるため Phase 5 では対象外。
