@@ -62,6 +62,8 @@
   - [x] 文献表記（2026-12-07）：全 publication の `publication_short` を空に（citation 表示は short を優先するため）。
         `layouts/partials/page_metadata_authors.html`（テーマ部品の上書き）で、英語タイトルの論文では本人を
         プロフィールの `citation_name`（Shoichi Hasegawa）で表示。公開サイトで確認済み
+  - [x] 共著者をフルネームに（英語論文14本、researchmap 表記）。About me 受賞表の「対象」追加
+        （HSR優秀発表賞2025・ロボカップ研究賞2024/2023・HSR優秀論文賞2023、日英）。公開サイトで確認済み（2026-12-07）
   - [ ] 段階C 英語：`content/en/publications.md` を同じ構成で作る（未着手）
     - 今後 `content/ja/about.md` を更新したら `content/en/about.md` も同じように更新する
 
