@@ -34,7 +34,7 @@ reading_time: false
 11. Taichi Sakaguchi, Akira Taniguchi, Yoshinobu Hagiwara, Lotfi El Hafi, **Shoichi Hasegawa**, Tadahiro Taniguchi, "Object Instance Retrieval in Assistive Robotics: Leveraging Fine-Tuned SimSiam with Multi-View Images Based on 3D Semantic Map," *2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*, pp. 7817-7824, 2024年10月. [DOI](https://doi.org/10.1109/iros58592.2024.10802697)
 12. Hikaru Nakagawa, **Shoichi Hasegawa**, Yoshinobu Hagiwara, Akira Taniguchi, Tadahiro Taniguchi, "Pointing Frame Estimation With Audio-Visual Time Series Data for Daily Life Service Robots," *2024 IEEE International Conference on Systems, Man, and Cybernetics (SMC)*, pp. 2949-2956, 2024年10月. [DOI](https://doi.org/10.1109/smc54092.2024.10831649) 🏆 Best Paper Award (Franklin V. Taylor Memorial Award)
 13. Akira Oyama, **Shoichi Hasegawa**, Hikaru Nakagawa, Akira Taniguchi, Yoshinobu Hagiwara, Tadahiro Taniguchi, "Exophora Resolution of Linguistic Instructions with a Demonstrative based on Real-World Multimodal Information," *2023 32nd IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)*, pp. 2617-2623, 2023年8月. [DOI](https://doi.org/10.1109/ro-man57019.2023.10309487) 🏆 ロボカップ研究賞
-14. **Shoichi Hasegawa**, Akira Taniguchi, Yoshinobu Hagiwara, Lotfi El Hafi, Tadahiro Taniguchi, "Inferring Place-Object Relationships by Integrating Probabilistic Logic and Multimodal Spatial Concepts," *2023 IEEE/SICE International Symposium on System Integration (SII)*, pp. 1-8, 2023年1月. [DOI](https://doi.org/10.1109/sii55687.2023.10039318) 🏆 Best Paper Award, SICE International Young Authors Award, 計測自動制御学会 関西支部 奨励賞, 2022年度 情報理工学研究科 研究奨励賞
+14. **Shoichi Hasegawa**, Akira Taniguchi, Yoshinobu Hagiwara, Lotfi El Hafi, Tadahiro Taniguchi, "Inferring Place-Object Relationships by Integrating Probabilistic Logic and Multimodal Spatial Concepts," *2023 IEEE/SICE International Symposium on System Integration (SII)*, pp. 1-8, 2023年1月. [DOI](https://doi.org/10.1109/sii55687.2023.10039318) 🏆 Best Paper Award, SICE International Young Authors Award, 計測自動制御学会 関西支部 奨励賞, 2022年度 情報理工学研究科 研究奨励賞, ロボカップ研究賞
 
 ## プレプリント
 
@@ -86,7 +86,7 @@ reading_time: false
 14. 大山 瑛, **長谷川 翔一**, 谷口 彰, 萩原 良信, 谷口 忠大, "基盤モデルと音源定位を用いた情報が欠損した入力にロバストな外部照応解析," *R-GIRO「記号創発システム科学創成」2024 年度・成果報告会*, 2025年2月.
 15. 石川 朋親, **長谷川 翔一**, 谷口 彰, 萩原 良信, 谷口 忠大, "ロボットの長期的能動探索によるセマンティックマッピング," *R-GIRO「記号創発システム科学創成」2024 年度・成果報告会*, 2025年2月.
 16. **長谷川 翔一**, 村田 健人, 石川 朋親, 萩原 良信, 谷口 彰, エル ハフィ ロトフィ, ガルシア グスタボ, 谷口 忠大, "大規模言語モデルによる複数ロボットの知識統合とタスク割当を用いた現場学習のコスト削減," *R-GIRO「記号創発システム科学創成」2024 年度・成果報告会*, 2025年2月. 🏆 ポスター発表賞
-17. **長谷川翔一**, 村田健人, 石川朋親, 萩原良信, 谷口彰, エル ハフィ ロトフィ, ガルシア グスタボ, 谷口忠大, "複数ロボットの現場知識に基づく大規模言語モデルによるタスク割当と行動計画," *HSRコミュニティ2024総会*, 2024年11月.
+17. **長谷川翔一**, 村田健人, 石川朋親, 萩原良信, 谷口彰, エル ハフィ ロトフィ, ガルシア グスタボ, 谷口忠大, "複数ロボットの現場知識に基づく大規模言語モデルによるタスク割当と行動計画," *HSRコミュニティ2024総会*, 2024年11月. 🏆 HSRコミュニティ優秀発表賞
 18. Saki Hashimoto, Tomochika Ishikawa, **Shoichi Hasegawa**, Akira Taniguchi, Yoshinobu Hagiwara, Lotfi El Hafi, Tadahiro Taniguchi, "Ownership Information Acquisition of Objects in the environment by Active Question Generation with Multimodal Large Language Models and Probabilistic Generative Models," *Workshop on Spoken Dialogue Systems for Cybernetic Avatars (SDS4CA)*, 2024年9月.
 19. **長谷川 翔一**, "生活支援ロボットの行動計画のための大規模言語モデルと場所概念モデルの活用," *2023年度下期衣笠ライスボールセミナー (2023年度 立命館大学大学院リサーチプロポーザルコンテスト 大賞受賞者の発表)*, 2023年11月.
 20. **長谷川翔一**, "常識的知識を活用した家庭用ロボットにより効率的な生活支援を実現する," *2023年度上期BKCライスボールセミナー*, 2023年5月.
