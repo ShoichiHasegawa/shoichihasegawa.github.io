@@ -50,17 +50,17 @@ profiles:
 
 interests:
   - Intelligent Robotics
-  - Service Robots
+  - Service Robotics
+  - Machine Learning
   - Multimodal Language Understanding
   - Symbol Emergence in Robotics
-  - Foundation Models
 
 education:
   - area: Ph.D. in Engineering (Information Science and Engineering)
     institution: Ritsumeikan University, Apr. 2022 - Sep. 2026
-  - area: "M.E. in Information Science and Engineering (GPA: 4.14/5.0)"
+  - area: M.E. in Information Science and Engineering
     institution: Ritsumeikan University, Apr. 2020 - Mar. 2022
-  - area: "B.E. in Science and Engineering (GPA: 4.25/5.0)"
+  - area: B.E. in Robotics, College of Science and Engineering
     institution: Ritsumeikan University, Apr. 2016 - Mar. 2020
 
 # work:
@@ -307,4 +307,4 @@ languages:
 ## About Me
 
 I am a Senior Researcher at the Ritsumeikan Global Innovation Research Organization, Ritsumeikan University, Japan, and also work as Assistant Technical Staff at the Graduate School of Informatics, Kyoto University.
-I received my Ph.D. in Engineering from [Ritsumeikan University](https://en.ritsumei.ac.jp/gsise/) in September 2026, advised by [Prof. Tadahiro Taniguchi](https://www.tanichu.com/) and [Prof. Nobutaka Shimada](https://researchmap.jp/nobutakashimada).
+I received my Ph.D. in Engineering from [Ritsumeikan University](https://en.ritsumei.ac.jp/gsise/) in 2026, advised by [Prof. Tadahiro Taniguchi](https://www.tanichu.com/) and [Prof. Nobutaka Shimada](https://researchmap.jp/nobutakashimada).

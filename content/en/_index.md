@@ -43,7 +43,7 @@ sections:
 
         <u><strong>Keywords</strong></u>:  
         Domestic Service Robot, Multimodal Language Understanding,   
-        Probabilistic Generative Models, Foundation Models,   
+        Probabilistic Generative Models,   
         Symbol Emergence in Robotics
 
     design:
