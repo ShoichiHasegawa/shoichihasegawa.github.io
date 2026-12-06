@@ -25,10 +25,10 @@ authors:
 author_notes:
   - "Corresponding author"
 date: "2025-07-01T00:00:00Z"
-doi: ""
+doi: "10.1109/ARSO64737.2025.11124957"
 publication_types: ["paper-conference"]
-publication: "*IEEE International Conference on Advanced Robotics and its Social Impacts (ARSO)*, Japan"
-publication_short: "ARSO 2025"
+publication: "*IEEE International Conference on Advanced Robotics and its Social Impacts (ARSO)*, pp. 182-187, Japan"
+publication_short: ""
 abstract: ""
 summary: ""
 tags:

@@ -10,10 +10,10 @@ author_notes:
   - ""
   - "Corresponding author"
 date: "2024-10-01T00:00:00Z"
-doi: ""
+doi: "10.1109/SMC54092.2024.10831649"
 publication_types: ["paper-conference"]
 publication: "*IEEE International Conference on Systems, Man, and Cybernetics (SMC)*, pp. 2949-2956, Malaysia"
-publication_short: "SMC 2024"
+publication_short: ""
 abstract: ""
 summary: "🏆 Best Paper Award"
 tags:

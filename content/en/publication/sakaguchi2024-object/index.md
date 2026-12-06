@@ -14,7 +14,7 @@ date: "2024-10-01T00:00:00Z"
 doi: "10.1109/IROS58592.2024.10802697"
 publication_types: ["paper-conference"]
 publication: "*IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*, pp. 7817-7824, Abu Dhabi"
-publication_short: "IROS 2024"
+publication_short: ""
 abstract: ""
 summary: ""
 tags:

@@ -11,10 +11,10 @@ author_notes:
   - ""
   - "Corresponding author"
 date: "2024-12-01T00:00:00Z"
-doi: ""
+doi: "10.1109/IRC63610.2024.00032"
 publication_types: ["paper-conference"]
 publication: "*IEEE International Conference on Robotic Computing (IRC)*, pp. 139-146, Japan"
-publication_short: "IRC 2024"
+publication_short: ""
 abstract: ""
 summary: "🏆 Best Paper Award"
 tags:

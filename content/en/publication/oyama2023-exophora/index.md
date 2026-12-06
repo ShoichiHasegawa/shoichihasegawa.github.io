@@ -8,10 +8,10 @@ authors:
   - Y. Hagiwara
   - T. Taniguchi
 date: "2023-08-01T00:00:00Z"
-doi: ""
+doi: "10.1109/RO-MAN57019.2023.10309487"
 publication_types: ["paper-conference"]
 publication: "*IEEE International Conference on Robot & Human Interactive Communication (RO-MAN)*, pp. 2617-2623, Korea"
-publication_short: "RO-MAN 2023"
+publication_short: ""
 abstract: ""
 summary: "🏆 ロボカップ研究賞"
 tags:

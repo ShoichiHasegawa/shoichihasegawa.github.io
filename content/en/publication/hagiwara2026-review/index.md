@@ -7,7 +7,7 @@ date: "2026-10-01T00:00:00Z"
 doi: "10.1080/01691864.2026.2738311"
 publication_types: ["article-journal"]
 publication: "*Advanced Robotics*, pp. 1-27"
-publication_short: "Advanced Robotics"
+publication_short: ""
 abstract: ""
 summary: ""
 tags:

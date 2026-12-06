@@ -9,6 +9,9 @@ name_pronunciation: 長谷川 翔一
 first_name: Shoichi
 last_name: Hasegawa
 
+# English name used for the site owner in English paper citations
+citation_name: Shoichi Hasegawa
+
 # Status emoji
 status:
   icon: ☕️

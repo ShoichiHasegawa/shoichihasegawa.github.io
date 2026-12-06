@@ -11,7 +11,7 @@ date: "2023-09-01T00:00:00Z"
 doi: ""
 publication_types: ["paper-conference"]
 publication: "*第41回日本ロボット学会学術講演会 (RSJ)*, 大阪"
-publication_short: "RSJ 2023"
+publication_short: ""
 abstract: ""
 summary: "🏆 HSRコミュニティ優秀論文賞, 🏆 第5回 優秀研究・技術賞"
 tags:

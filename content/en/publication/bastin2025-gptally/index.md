@@ -18,10 +18,10 @@ author_notes:
   - ""
   - "Corresponding author"
 date: "2025-01-01T00:00:00Z"
-doi: ""
+doi: "10.1109/SII59315.2025.10870936"
 publication_types: ["paper-conference"]
 publication: "*IEEE/SICE International Symposium on System Integration (SII)*, pp. 878-884, Germany"
-publication_short: "SII 2025"
+publication_short: ""
 abstract: ""
 summary: ""
 tags:

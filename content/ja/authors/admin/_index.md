@@ -9,6 +9,9 @@ name_pronunciation: はせがわ しょういち
 first_name: 翔一
 last_name: 長谷川
 
+# English name used for the site owner in English paper citations
+citation_name: Shoichi Hasegawa
+
 # Status emoji
 status:
   icon: ☕️

@@ -10,7 +10,7 @@ date: "2025-12-01T00:00:00Z"
 doi: "10.1109/ACCESS.2025.3647727"
 publication_types: ["article-journal"]
 publication: "*IEEE Access*, Vol. 13, pp. 216937-216955"
-publication_short: "IEEE Access"
+publication_short: ""
 abstract: ""
 summary: ""
 tags:

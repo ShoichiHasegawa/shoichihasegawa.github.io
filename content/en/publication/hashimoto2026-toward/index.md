@@ -12,7 +12,7 @@ date: "2026-02-01T00:00:00Z"
 doi: "10.1007/s10015-026-01116-7"
 publication_types: ["article-journal"]
 publication: "*Artificial Life and Robotics*, Vol. 31, No. 2, pp. 389-404"
-publication_short: "ALR"
+publication_short: ""
 abstract: ""
 summary: ""
 tags:

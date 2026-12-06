@@ -2,21 +2,21 @@
 title: "大規模言語モデルによる複数ロボットの知識統合とタスク割当を用いた現場学習のコスト削減"
 authors:
   - admin
-  - K. Murata
-  - T. Ishikawa
-  - Y. Hagiwara
-  - A. Taniguchi
-  - L. El Hafi
-  - G. Garcia
-  - T. Taniguchi
+  - 村田 健人
+  - 石川 朋親
+  - 萩原 良信
+  - 谷口 彰
+  - エル ハフィ ロトフィ
+  - ガルシア グスタボ
+  - 谷口 忠大
 author_notes:
   - "Equal contribution"
   - "Equal contribution"
-date: "2024-01-01T00:00:00Z"
-doi: ""
+date: "2025-09-01T00:00:00Z"
+doi: "10.7210/jrsj.43.703"
 publication_types: ["article-journal"]
-publication: "*Journal of RSJ Letter*"
-publication_short: "JRSJ Letter"
+publication: "*日本ロボット学会誌*, Vol. 43, No. 7, pp. 703-706"
+publication_short: ""
 abstract: ""
 summary: ""
 tags:

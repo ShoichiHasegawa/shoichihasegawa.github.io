@@ -13,7 +13,7 @@ date: "2025-08-01T00:00:00Z"
 doi: "10.1109/RO-MAN63969.2025.11217563"
 publication_types: ["paper-conference"]
 publication: "*IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)*, pp. 563-570, Netherlands"
-publication_short: "RO-MAN 2025"
+publication_short: ""
 abstract: ""
 summary: ""
 tags:

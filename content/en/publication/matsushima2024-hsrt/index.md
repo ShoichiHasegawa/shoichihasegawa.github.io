@@ -28,7 +28,7 @@ date: "2024-09-01T00:00:00Z"
 doi: ""
 publication_types: ["paper-conference"]
 publication: "*第42回日本ロボット学会学術講演会 (RSJ)*, 大阪"
-publication_short: "RSJ 2024"
+publication_short: ""
 abstract: ""
 summary: ""
 tags:
