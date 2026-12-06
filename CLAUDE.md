@@ -56,8 +56,13 @@
         ホームの publication ブロックは `sort_by: home_order` / `sort_ascending: true`
         （`weight` は業績一覧の並びに影響するので使わない）。新規4本（IEEE Access 2025, Advanced Robotics 2026,
         ALR 2026 ×2）を追加。公開サイトで順番を確認済み
-  - [ ] 段階C（＝段階4）：業績詳細を researchmap から埋める（論文23・講演32・MISC 27件。
-        API `https://api.researchmap.jp/shoichi_hasegawa/{published_papers,presentations,misc}?limit=1000`）
+  - [x] 段階C 日本語（2026-12-07）：`content/ja/publications.md` を researchmap から作成（82件、種類別・新しい順、
+        accepted は「（採録決定）」、🏆 受賞注記はユーザー確認済み）。
+        API `https://api.researchmap.jp/shoichi_hasegawa/{published_papers,presentations,misc}?limit=1000`
+  - [x] 文献表記（2026-12-07）：全 publication の `publication_short` を空に（citation 表示は short を優先するため）。
+        `layouts/partials/page_metadata_authors.html`（テーマ部品の上書き）で、英語タイトルの論文では本人を
+        プロフィールの `citation_name`（Shoichi Hasegawa）で表示。公開サイトで確認済み
+  - [ ] 段階C 英語：`content/en/publications.md` を同じ構成で作る（未着手）
     - 今後 `content/ja/about.md` を更新したら `content/en/about.md` も同じように更新する
 
 ## 次にやること
