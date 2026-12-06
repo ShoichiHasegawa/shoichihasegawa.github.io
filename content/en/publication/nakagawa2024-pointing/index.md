@@ -1,11 +1,11 @@
 ---
 title: "Pointing Frame Estimation with Audio-Visual Time Series Data for Daily Life Service Robots"
 authors:
-  - H. Nakagawa
+  - Hikaru Nakagawa
   - admin
-  - Y. Hagiwara
-  - A. Taniguchi
-  - T. Taniguchi
+  - Yoshinobu Hagiwara
+  - Akira Taniguchi
+  - Tadahiro Taniguchi
 author_notes:
   - ""
   - "Corresponding author"

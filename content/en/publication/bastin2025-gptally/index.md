@@ -1,14 +1,14 @@
 ---
 title: "GPTAlly: A Safety-Oriented System for Human-Robot Collaboration based on Foundation Models"
 authors:
-  - B. Bastin
+  - Brieuc Bastin
   - admin
-  - J. Solis
-  - R. Ronsse
-  - B. Macq
-  - L. El Hafi
-  - G. A. Garcia Ricardez
-  - T. Taniguchi
+  - Jorge Solis
+  - Renaud Ronsse
+  - Benoit Macq
+  - Lotfi El Hafi
+  - Gustavo Alfonso Garcia Ricardez
+  - Tadahiro Taniguchi
 author_notes:
   - ""
   - ""

@@ -83,7 +83,7 @@ sections:
         | 2026年2月 | ポスター発表賞<br><small>対象：大規模言語モデルを活用したユーザの背景情報と物体の使用履歴に基づく所有者情報の獲得</small> | R-GIRO 記号創発システム科学創成 |
         | 2025年10月 | 2025年度 立命館大学大学院リサーチプロポーザルコンテスト 敢闘賞<br><small>対象：SpCoRAP: 大規模言語モデルを用いたロボット行動計画のための空間概念に基づくプロンプトと逐次フィードバック</small> | 立命館大学 大学院キャリアパス推進室 |
         | 2025年9月 | 2025年度 立命館大学はりたけ椋本情報理工学研究科研究奨励賞 | 立命館大学 情報理工学研究科 |
-        | 2025年9月 | HSRコミュニティ優秀発表賞 | 日本ロボット学会 インテリジェントホームロボティクス研究専門委員会 |
+        | 2025年9月 | HSRコミュニティ優秀発表賞<br><small>対象：複数ロボットの現場知識に基づく大規模言語モデルによるタスク割当と行動計画</small> | 日本ロボット学会 インテリジェントホームロボティクス研究専門委員会 |
         | 2025年2月 | 2024年度 情報理工学研究科 研究奨励賞<br><small>対象：大規模言語モデルによる複数ロボットの知識統合とタスク割当を用いた現場学習のコスト削減</small> | 立命館大学 情報理工学研究科 |
         | 2025年2月 | ポスター発表賞<br><small>対象：大規模言語モデルによる複数ロボットの知識統合とタスク割当を用いた現場学習のコスト削減</small> | R-GIRO 記号創発システム科学創成 |
         | 2025年2月 | ポスター発表最優秀賞<br><small>対象：LLMを用いた複線径路等至性アプローチ（TEA）向けのツールの開発と研究</small> | R-GIRO 記号創発システム科学創成 |
@@ -91,14 +91,14 @@ sections:
         | 2024年11月 | [2024年度 立命館大学大学院リサーチプロポーザルコンテスト 優秀賞](https://www.ritsumei.ac.jp/ru_gr/g-career/news/detail/?id=44)<br><small>対象：日常対話で指示語を含む曖昧な指示を理解するサービスロボット</small> | 立命館大学 大学院キャリアパス推進室 |
         | 2024年10月 | [Franklin V. Taylor Memorial Award (Best Paper Award, SMC 2024)](https://www.ieeesmc.org/about-smcs/awards/franklin-v-taylor-memorial-award/)<br><small>対象：Pointing Frame Estimation with Audio-Visual Time Series Data for Daily Life Service Robots</small> | IEEE, SMC |
         | 2024年9月 | [第5回 優秀研究・技術賞](https://robogaku.jp/news/2024/award2024/ac-kengi.html)<br><small>対象：現場環境で学習した知識に基づく曖昧な発話からの生活物理支援タスク</small> | 日本ロボット学会 |
-        | 2024年4月 | ロボカップ研究賞 | ロボカップ日本委員会 |
+        | 2024年4月 | ロボカップ研究賞<br><small>対象：Exophora Resolution of Linguistic Instructions with a Demonstrative based on Real-World Multimodal Information</small> | ロボカップ日本委員会 |
         | 2024年4月 | RoboCup Japan Open 2024 @Home DSPL Technical Challenge 3位<br><small>対象：複数ロボットの現場知識を活用した基盤モデルによるタスク割当と行動計画</small> | ロボカップジャパンオープン2024 @ホームリーグ実行委員会 |
         | 2024年2月 | 2023年度 情報理工学研究科 研究奨励賞<br><small>対象：Integrating probabilistic logic and multimodal spatial concepts for efficient robotic object search in home environments</small> | 立命館大学 情報理工学研究科 |
         | 2024年1月 | [計測自動制御学会 関西支部 奨励賞](http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1646957/)<br><small>対象：Inferring Place-Object Relationships by Integrating Probabilistic Logic and Multimodal Spatial Concepts</small> | 計測自動制御学会 関西支部 |
         | 2023年11月 | [第4回とめ研究所若手研究者懸賞論文 優秀賞](http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1593684/)<br><small>対象：確率論理とマルチモーダル場所概念の統合による確率的プランニング</small> | 株式会社とめ研究所 |
         | 2023年11月 | [2023年度 立命館大学大学院リサーチプロポーザルコンテスト 大賞](https://www.ritsumei.ac.jp/data.jsp?database=R109gcNews&id=328)<br><small>対象：生活支援ロボットの行動計画のための大規模言語モデルと場所概念モデルの活用</small> | 立命館大学 大学院キャリアパス推進室 |
-        | 2023年9月 | HSRコミュニティ優秀論文賞 | |
-        | 2023年5月 | ロボカップ研究賞 | ロボカップ日本委員会 |
+        | 2023年9月 | HSRコミュニティ優秀論文賞<br><small>対象：現場環境で学習した知識に基づく曖昧な発話からの生活物理支援タスク</small> | |
+        | 2023年5月 | ロボカップ研究賞<br><small>対象：Inferring Place-Object Relationships by Integrating Probabilistic Logic and Multimodal Spatial Concepts</small> | ロボカップ日本委員会 |
         | 2023年5月 | RoboCup Japan Open 2023 @Home DSPL Technical Challenge 準優勝<br><small>対象：現場環境で獲得した知識に基づく大規模言語モデルを活用した行動計画</small> | ロボカップジャパンオープン2023 @ホームリーグ実行委員会 |
         | 2023年3月 | [RoboCup Japan Open 2022 @Home DSPL Technical Challenge 優勝](https://www.ritsumei.ac.jp/news/detail/?id=3079)<br><small>対象：家庭環境で学習した知識に基づく曖昧な発話からの生活支援タスク</small> | ロボカップジャパンオープン2022 @ホームリーグ実行委員会 |
         | 2023年3月 | 2022年度 情報理工学研究科 研究奨励賞<br><small>対象：Inferring Place-Object Relationships by Integrating Probabilistic Logic and Multimodal Spatial Concepts</small> | 立命館大学 情報理工学研究科 |

@@ -1,14 +1,14 @@
 ---
 title: "Integrating Multimodal Communication and Comprehension Evaluation during Human-Robot Collaboration for Increased Reliability of Foundation Model-based Task Planning Systems"
 authors:
-  - E. Martin
+  - Eden Martin
   - admin
-  - J. Solis
-  - B. Macq
-  - R. Ronsse
-  - G. A. Garcia Ricardez
-  - L. El Hafi
-  - T. Taniguchi
+  - Jorge Solis
+  - Benoit Macq
+  - Renaud Ronsse
+  - Gustavo Alfonso Garcia Ricardez
+  - Lotfi El Hafi
+  - Tadahiro Taniguchi
 author_notes:
   - ""
   - ""

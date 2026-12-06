@@ -1,12 +1,12 @@
 ---
 title: "Object Instance Retrieval in Assistive Robotics: Leveraging Fine-Tuned SimSiam with Multi-View Images Based on 3D Semantic Map"
 authors:
-  - T. Sakaguchi
-  - A. Taniguchi
-  - Y. Hagiwara
-  - L. El Hafi
+  - Taichi Sakaguchi
+  - Akira Taniguchi
+  - Yoshinobu Hagiwara
+  - Lotfi El Hafi
   - admin
-  - T. Taniguchi
+  - Tadahiro Taniguchi
 author_notes:
   - ""
   - "Corresponding author"

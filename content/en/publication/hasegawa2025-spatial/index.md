@@ -2,10 +2,10 @@
 title: "Spatial Concepts-Based Prompts With Large Language Models for Robot Action Planning"
 authors:
   - admin
-  - Y. Hagiwara
-  - A. Taniguchi
-  - L. El Hafi
-  - T. Taniguchi
+  - Yoshinobu Hagiwara
+  - Akira Taniguchi
+  - Lotfi El Hafi
+  - Tadahiro Taniguchi
 date: "2025-12-01T00:00:00Z"
 doi: "10.1109/ACCESS.2025.3647727"
 publication_types: ["article-journal"]

@@ -1,11 +1,11 @@
 ---
 title: "ECRAP: Exophora Resolution and Classifying User Commands for Robot Action Planning by Large Language Models"
 authors:
-  - A. Oyama
+  - Akira Oyama
   - admin
-  - Y. Hagiwara
-  - A. Taniguchi
-  - T. Taniguchi
+  - Yoshinobu Hagiwara
+  - Akira Taniguchi
+  - Tadahiro Taniguchi
 date: "2024-12-01T00:00:00Z"
 doi: "10.1109/IRC63610.2024.00007"
 publication_types: ["paper-conference"]

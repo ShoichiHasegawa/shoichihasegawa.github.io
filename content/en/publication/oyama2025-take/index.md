@@ -1,11 +1,11 @@
 ---
 title: "Take That for Me: Multimodal Exophora Resolution with Interactive Questioning for Ambiguous Out-of-View Instructions"
 authors:
-  - A. Oyama
+  - Akira Oyama
   - admin
-  - A. Taniguchi
-  - Y. Hagiwara
-  - T. Taniguchi
+  - Akira Taniguchi
+  - Yoshinobu Hagiwara
+  - Tadahiro Taniguchi
 author_notes:
   - ""
   - "Corresponding author"

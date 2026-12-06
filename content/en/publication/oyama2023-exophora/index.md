@@ -1,12 +1,12 @@
 ---
 title: "Exophora Resolution of Linguistic Instructions with a Demonstrative based on Real-World Multimodal Information"
 authors:
-  - A. Oyama
+  - Akira Oyama
   - admin
-  - H. Nakagawa
-  - A. Taniguchi
-  - Y. Hagiwara
-  - T. Taniguchi
+  - Hikaru Nakagawa
+  - Akira Taniguchi
+  - Yoshinobu Hagiwara
+  - Tadahiro Taniguchi
 date: "2023-08-01T00:00:00Z"
 doi: "10.1109/RO-MAN57019.2023.10309487"
 publication_types: ["paper-conference"]

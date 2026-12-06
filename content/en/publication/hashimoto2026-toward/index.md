@@ -1,13 +1,13 @@
 ---
 title: "Toward ownership understanding of objects: active question generation with large language model and probabilistic generative model"
 authors:
-  - S. Hashimoto
+  - Saki Hashimoto
   - admin
-  - T. Ishikawa
-  - A. Taniguchi
-  - Y. Hagiwara
-  - L. El Hafi
-  - T. Taniguchi
+  - Tomochika Ishikawa
+  - Akira Taniguchi
+  - Yoshinobu Hagiwara
+  - Lotfi El Hafi
+  - Tadahiro Taniguchi
 date: "2026-02-01T00:00:00Z"
 doi: "10.1007/s10015-026-01116-7"
 publication_types: ["article-journal"]

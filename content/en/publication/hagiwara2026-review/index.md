@@ -1,7 +1,7 @@
 ---
 title: "A Review of Open-Vocabulary Semantic Mapping and Navigation with Foundation Models for Mobile Robots"
 authors:
-  - Y. Hagiwara
+  - Yoshinobu Hagiwara
   - admin
 date: "2026-10-01T00:00:00Z"
 doi: "10.1080/01691864.2026.2738311"

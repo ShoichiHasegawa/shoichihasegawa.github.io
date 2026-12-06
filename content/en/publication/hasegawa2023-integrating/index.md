@@ -2,10 +2,10 @@
 title: "Integrating Probabilistic Logic and Multimodal Spatial Concepts for Efficient Robotic Object Search in Home Environments"
 authors:
   - admin
-  - A. Taniguchi
-  - Y. Hagiwara
-  - L. El Hafi
-  - T. Taniguchi
+  - Akira Taniguchi
+  - Yoshinobu Hagiwara
+  - Lotfi El Hafi
+  - Tadahiro Taniguchi
 date: "2023-01-01T00:00:00Z"
 doi: "10.1080/18824889.2023.2283954"
 publication_types: ["article-journal"]

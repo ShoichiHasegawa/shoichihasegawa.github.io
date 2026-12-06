@@ -1,27 +1,27 @@
 ---
 title: "Public Evaluation on Potential Social Impacts of Fully Autonomous Cybernetic Avatars for Physical Support in Daily-Life Environments: Large-Scale Demonstration and Survey at Avatar Land"
 authors:
-  - L. El Hafi
-  - K. Onishi
+  - Lotfi El Hafi
+  - Kazuma Onishi
   - admin
-  - A. Oyama
-  - T. Ishikawa
-  - M. Osada
-  - C. Tornberg
-  - R. Kado
-  - K. Murata
-  - S. Hashimoto
-  - S. Carrera Villalobos
-  - A. Taniguchi
-  - G. A. Garcia Ricardez
-  - Y. Hagiwara
-  - T. Aoki
-  - K. Iwata
-  - T. Horii
-  - Y. Horikawa
-  - T. Miyashita
-  - T. Taniguchi
-  - H. Ishiguro
+  - Akira Oyama
+  - Tomochika Ishikawa
+  - Masashi Osada
+  - Carl Tornberg
+  - Ryoma Kado
+  - Kento Murata
+  - Saki Hashimoto
+  - Sebastian Carrera Villalobos
+  - Akira Taniguchi
+  - Gustavo Alfonso Garcia Ricardez
+  - Yoshinobu Hagiwara
+  - Tatsuya Aoki
+  - Kensuke Iwata
+  - Takato Horii
+  - Yukiko Horikawa
+  - Takahiro Miyashita
+  - Tadahiro Taniguchi
+  - Hiroshi Ishiguro
 author_notes:
   - "Corresponding author"
 date: "2025-07-01T00:00:00Z"

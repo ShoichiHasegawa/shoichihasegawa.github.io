@@ -1,13 +1,13 @@
 ---
 title: "Multi-robot task planning for multi-object retrieval tasks with distributed on-site knowledge via large language models"
 authors:
-  - K. Murata
+  - Kento Murata
   - admin
-  - T. Ishikawa
-  - Y. Hagiwara
-  - A. Taniguchi
-  - L. El Hafi
-  - T. Taniguchi
+  - Tomochika Ishikawa
+  - Yoshinobu Hagiwara
+  - Akira Taniguchi
+  - Lotfi El Hafi
+  - Tadahiro Taniguchi
 date: "2026-04-01T00:00:00Z"
 doi: "10.1007/s10015-026-01123-8"
 publication_types: ["article-journal"]

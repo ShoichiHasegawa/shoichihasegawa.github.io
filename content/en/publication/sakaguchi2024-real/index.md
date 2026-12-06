@@ -1,12 +1,12 @@
 ---
 title: "Real-World Instance-Specific Image Goal Navigation: Bridging Domain Gaps via Contrastive Learning"
 authors:
-  - T. Sakaguchi
-  - A. Taniguchi
-  - Y. Hagiwara
-  - L. El Hafi
+  - Taichi Sakaguchi
+  - Akira Taniguchi
+  - Yoshinobu Hagiwara
+  - Lotfi El Hafi
   - admin
-  - T. Taniguchi
+  - Tadahiro Taniguchi
 author_notes:
   - ""
   - "Corresponding author"
