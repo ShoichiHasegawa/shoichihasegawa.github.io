@@ -21,7 +21,7 @@ abstract: ""
 summary: ""
 tags:
   - Large Language Models-based Multi-Robot Collaboration
-featured: true
+featured: false
 url_pdf: ""
 url_code: ""
 url_arxiv: ""

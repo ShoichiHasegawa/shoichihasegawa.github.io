@@ -19,7 +19,7 @@ abstract: ""
 summary: "🏆 Best Paper Award"
 tags:
   - Instance Specific Image-Goal Navigation with Self-Supervised Learning
-featured: true
+featured: false
 url_pdf: ""
 url_code: "https://github.com/EmergentSystemLabStudent/DomainBridgingNav"
 url_arxiv: ""

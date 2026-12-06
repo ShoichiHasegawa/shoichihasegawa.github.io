@@ -11,15 +11,16 @@ author_notes:
   - ""
   - "Corresponding author"
 date: "2024-10-01T00:00:00Z"
-doi: ""
+doi: "10.1109/IROS58592.2024.10802697"
 publication_types: ["paper-conference"]
-publication: "*IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*, Abu Dhabi"
+publication: "*IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*, pp. 7817-7824, Abu Dhabi"
 publication_short: "IROS 2024"
 abstract: ""
 summary: ""
 tags:
   - Instance Specific Image-Goal Navigation with Self-Supervised Learning
 featured: true
+home_order: 6
 url_pdf: ""
 url_code: "https://github.com/EmergentSystemLabStudent/MultiViewRetrieve"
 url_arxiv: ""

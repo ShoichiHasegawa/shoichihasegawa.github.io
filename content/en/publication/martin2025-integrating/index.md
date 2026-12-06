@@ -26,7 +26,7 @@ abstract: ""
 summary: ""
 tags:
   - Foundation Models for Human-Robot Interaction
-featured: true
+featured: false
 url_pdf: ""
 url_code: ""
 url_arxiv: ""

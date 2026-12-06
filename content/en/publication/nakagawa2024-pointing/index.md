@@ -19,6 +19,7 @@ summary: "🏆 Best Paper Award"
 tags:
   - Gesture Recognition
 featured: true
+home_order: 7
 url_pdf: ""
 url_code: ""
 url_arxiv: ""

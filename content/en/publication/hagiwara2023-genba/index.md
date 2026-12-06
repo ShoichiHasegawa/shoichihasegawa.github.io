@@ -16,7 +16,7 @@ abstract: ""
 summary: "🏆 HSRコミュニティ優秀論文賞, 🏆 第5回 優秀研究・技術賞"
 tags:
   - Large Language Models-based Robot Action Planning
-featured: true
+featured: false
 url_pdf: ""
 url_code: ""
 url_arxiv: ""

@@ -16,7 +16,7 @@ abstract: ""
 summary: "🏆 ロボカップ研究賞"
 tags:
   - Exophora Resolution
-featured: true
+featured: false
 url_pdf: ""
 url_code: ""
 url_arxiv: ""

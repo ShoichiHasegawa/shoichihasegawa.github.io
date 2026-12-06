@@ -33,7 +33,7 @@ abstract: ""
 summary: ""
 tags:
   - Robotics Foundation Models
-featured: true
+featured: false
 url_pdf: ""
 url_code: ""
 url_arxiv: ""

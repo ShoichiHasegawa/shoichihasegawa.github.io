@@ -16,6 +16,7 @@ summary: ""
 tags:
   - Integration of Probabilistic Logic and Probabilistic Generative Models
 featured: true
+home_order: 8
 url_pdf: ""
 url_code: ""
 url_arxiv: ""

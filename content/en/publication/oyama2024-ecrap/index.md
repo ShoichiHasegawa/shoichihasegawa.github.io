@@ -15,7 +15,7 @@ abstract: ""
 summary: ""
 tags:
   - Exophora Resolution
-featured: true
+featured: false
 url_pdf: ""
 url_code: ""
 url_arxiv: ""

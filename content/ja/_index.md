@@ -165,7 +165,8 @@ sections:
         folders:
           - publication
         featured_only: true
-      order: desc
+      sort_by: home_order
+      sort_ascending: true
       archive:
         enable: true
         link: /publications/

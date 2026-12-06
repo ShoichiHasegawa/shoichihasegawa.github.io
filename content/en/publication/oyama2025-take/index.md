@@ -10,15 +10,16 @@ author_notes:
   - ""
   - "Corresponding author"
 date: "2025-08-01T00:00:00Z"
-doi: ""
+doi: "10.1109/RO-MAN63969.2025.11217563"
 publication_types: ["paper-conference"]
-publication: "*IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)*, Netherlands"
+publication: "*IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)*, pp. 563-570, Netherlands"
 publication_short: "RO-MAN 2025"
 abstract: ""
 summary: ""
 tags:
   - Exophora Resolution
 featured: true
+home_order: 5
 url_pdf: ""
 url_code: ""
 url_arxiv: ""
