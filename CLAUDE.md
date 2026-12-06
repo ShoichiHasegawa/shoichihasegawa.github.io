@@ -50,6 +50,14 @@
     - [x] 英3：英語 About me を日本語と同じ構成に（Career / Education & Degree / Fellowships &
           Scholarships / Awards 全35件 / Committees / Outreach / Skills & Hobbies / Languages）。
           未訳分は英訳しユーザー確認済み。受賞の表は日本語版に合わせ賞金額なし（公開サイトで確認済み 2026-12-06）
+  - [x] プロフィール修正（2026-12-07）：興味関心・学歴（GPA 削除、ロボティクス学科）・学位取得「2026年」・
+        キーワードから基盤モデル削除（日英とも）
+  - [x] 主要論文の入れ替え（2026-12-07）：8本を `featured: true` ＋ `home_order: 1〜8` で表示。
+        ホームの publication ブロックは `sort_by: home_order` / `sort_ascending: true`
+        （`weight` は業績一覧の並びに影響するので使わない）。新規4本（IEEE Access 2025, Advanced Robotics 2026,
+        ALR 2026 ×2）を追加。公開サイトで順番を確認済み
+  - [ ] 段階C（＝段階4）：業績詳細を researchmap から埋める（論文23・講演32・MISC 27件。
+        API `https://api.researchmap.jp/shoichi_hasegawa/{published_papers,presentations,misc}?limit=1000`）
     - 今後 `content/ja/about.md` を更新したら `content/en/about.md` も同じように更新する
 
 ## 次にやること
