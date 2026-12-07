@@ -96,7 +96,7 @@ reading_time: false
 24. **長谷川翔一**, "Integration of Probabilistic Logic and Spatial Concept Model for Daily Life Assistance by a Service Robot," *R-GIRO若手交流会*, 2022年11月.
 25. **長谷川翔一**, 萩原良信, 谷口彰, エルハフィロトフィ, 谷口忠大, "サービスロボットによる生活支援のための確率論理と場所概念モデルの統合," *R-GIRO「記号創発システム科学創成：実世界人工知能と次世代共生社会の学術融合研究拠点」キックオフシンポジウム*, 2022年8月. 🏆 ポスター発表賞
 26. 萩原良信, **長谷川翔一**, 伊藤昌樹, El Hafi Lotfi, 谷口彰, 谷口忠大, "確率論理と場所概念モデルの融合による確率的物体探索," *HSRコミュニティ2021年度総会*, 2022年3月.
-27. 萩原 良信, El Hafi Lotfi, 田口 慶志郎, 中村 仁, **長谷川 翔一**, 兼近 晃徳, "環境間における知識の転移に基づく場所概要の汎化と適応的獲得," *2020年度HSRユーザ会*, 2020年11月.
+27. 萩原 良信, El Hafi Lotfi, 田口 慶志郎, 中村 仁, **長谷川 翔一**, 兼近 晃徳, "環境間における知識の転移に基づく場所概念の汎化と適応的獲得," *2020年度HSRユーザ会*, 2020年11月.
 28. **Shoichi Hasegawa**, Kazuhiro Shimonomura, Ladig Robert, "Surface inspection of soft object using tactile image sensor," *The 15th Joint Workshop on Machine Perception and Robotics*, 2019年11月.
 
 ## 解説記事・その他
