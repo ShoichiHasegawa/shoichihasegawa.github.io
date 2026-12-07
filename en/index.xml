@@ -120,7 +120,194 @@ Titles of works written in Japanese are translated into English and marked &amp;
 &lt;li>&lt;strong>Shoichi Hasegawa&lt;/strong>, &amp;ldquo;Report on the 42nd Annual Conference of the Robotics Society of Japan (Organized Session: Intelligent Home Robotics (4/5)),&amp;rdquo; &lt;em>Journal of the Robotics Society of Japan&lt;/em>, Vol. 43, No. 2, pp. 178-179, Mar. 2025. (in Japanese)&lt;/li>
 &lt;li>&lt;strong>Shoichi Hasegawa&lt;/strong>, Koshi Makihara, Siddharth Padmanabhan, Yuta Wakabayashi, &amp;ldquo;Student Editorial Committee Interview Feature: Toward Thoughtful Robots in Which People Feel a &amp;lsquo;Heart&amp;rsquo;,&amp;rdquo; &lt;em>Journal of the Robotics Society of Japan&lt;/em>, Vol. 42, No. 3, Apr. 2024. (in Japanese)&lt;/li>
 &lt;li>&lt;strong>Shoichi Hasegawa&lt;/strong>, &amp;ldquo;Report on the 41st Annual Conference of the Robotics Society of Japan (Organized Session: Real-Robot Applications of Foundation Models (2/3)),&amp;rdquo; &lt;em>Journal of the Robotics Society of Japan&lt;/em>, Vol. 42, No. 1, pp. 48-49, Jan. 2024. &lt;a href="https://doi.org/10.7210/jrsj.42.48" target="_blank" rel="noopener">DOI&lt;/a> (in Japanese)&lt;/li>
-&lt;/ol></description></item><item><title>Research Theme 1 (TBD)</title><link>https://shoichihasegawa.github.io/en/research/theme-1/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/en/research/theme-1/</guid><description>&lt;p>Details of this research theme are coming soon.&lt;/p></description></item><item><title>Resources</title><link>https://shoichihasegawa.github.io/en/resources/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/en/resources/</guid><description>&lt;p>Software, datasets and other materials developed in my research.&lt;/p>
+&lt;/ol>
+&lt;h2 id="awards">Awards&lt;/h2>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Date&lt;/th>
+&lt;th>Award&lt;/th>
+&lt;th>Awarded by&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>Feb. 2026&lt;/td>
+&lt;td>Outstanding Research Award FY2025, Graduate School of Information Science and Engineering&lt;br>&lt;small>For: Spatial Concepts-Based Prompts With Large Language Models for Robot Action Planning&lt;/small>&lt;/td>
+&lt;td>Graduate School of Information Science and Engineering, Ritsumeikan University&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Feb. 2026&lt;/td>
+&lt;td>Poster Presentation Award&lt;br>&lt;small>For: Acquiring Object Ownership Information Based on User Background and Object Usage History Using Large Language Models&lt;/small>&lt;/td>
+&lt;td>R-GIRO Symbol Emergence Systems Science&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Oct. 2025&lt;/td>
+&lt;td>Fighting Spirit Award, Ritsumeikan University Graduate School Research Proposal Contest 2025&lt;br>&lt;small>For: SpCoRAP: Spatial Concept-Based Prompts and Iterative Feedback for Robot Action Planning Using Large Language Models&lt;/small>&lt;/td>
+&lt;td>Graduate School Career Path Promotion Office, Ritsumeikan University&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Sep. 2025&lt;/td>
+&lt;td>Haritake Mukumoto Research Encouragement Award FY2025, Graduate School of Information Science and Engineering&lt;/td>
+&lt;td>Graduate School of Information Science and Engineering, Ritsumeikan University&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Sep. 2025&lt;/td>
+&lt;td>HSR Community Excellent Presentation Award&lt;br>&lt;small>For: Task Allocation and Action Planning with Large Language Models Based on On-Site Knowledge of Multiple Robots&lt;/small>&lt;/td>
+&lt;td>RSJ Technical Committee on Intelligent Home Robotics&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Feb. 2025&lt;/td>
+&lt;td>Research Encouragement Award FY2024, Graduate School of Information Science and Engineering&lt;br>&lt;small>For: Reducing On-Site Learning Costs through Multi-Robot Knowledge Integration and Task Allocation Using Large Language Models&lt;/small>&lt;/td>
+&lt;td>Graduate School of Information Science and Engineering, Ritsumeikan University&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Feb. 2025&lt;/td>
+&lt;td>Poster Presentation Award&lt;br>&lt;small>For: Reducing On-Site Learning Costs through Multi-Robot Knowledge Integration and Task Allocation Using Large Language Models&lt;/small>&lt;/td>
+&lt;td>R-GIRO Symbol Emergence Systems Science&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Feb. 2025&lt;/td>
+&lt;td>Best Poster Presentation Award&lt;br>&lt;small>For: Development and Study of an LLM-Based Tool for the Trajectory Equifinality Approach (TEA)&lt;/small>&lt;/td>
+&lt;td>R-GIRO Symbol Emergence Systems Science&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Dec. 2024&lt;/td>
+&lt;td>&lt;a href="http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1991096/" target="_blank" rel="noopener">Best Paper Award (IRC 2024)&lt;/a>&lt;br>&lt;small>For: Real-world Instance-specific Image Goal Navigation: Bridging Domain Gaps via Contrastive Learning&lt;/small>&lt;/td>
+&lt;td>IEEE, IRC&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Nov. 2024&lt;/td>
+&lt;td>&lt;a href="https://www.ritsumei.ac.jp/ru_gr/g-career/news/detail/?id=44" target="_blank" rel="noopener">Excellence Award, Ritsumeikan University Graduate School Research Proposal Contest 2024&lt;/a>&lt;br>&lt;small>For: A Service Robot that Understands Ambiguous Instructions Containing Demonstratives in Daily Conversation&lt;/small>&lt;/td>
+&lt;td>Graduate School Career Path Promotion Office, Ritsumeikan University&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Oct. 2024&lt;/td>
+&lt;td>&lt;a href="https://www.ieeesmc.org/about-smcs/awards/franklin-v-taylor-memorial-award/" target="_blank" rel="noopener">Franklin V. Taylor Memorial Award (Best Paper Award, SMC 2024)&lt;/a> (1/755)&lt;br>&lt;small>For: Pointing Frame Estimation with Audio-Visual Time Series Data for Daily Life Service Robots&lt;/small>&lt;/td>
+&lt;td>IEEE, SMC&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Sep. 2024&lt;/td>
+&lt;td>&lt;a href="https://robogaku.jp/news/2024/award2024/ac-kengi.html" target="_blank" rel="noopener">5th Outstanding Research and Technology Award&lt;/a>&lt;br>&lt;small>For: Daily-Life Physical Support Tasks from Ambiguous Utterances Based on Knowledge Learned in On-Site Environments&lt;/small>&lt;/td>
+&lt;td>The Robotics Society of Japan&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Apr. 2024&lt;/td>
+&lt;td>RoboCup Research Award&lt;br>&lt;small>For: Exophora Resolution of Linguistic Instructions with a Demonstrative based on Real-World Multimodal Information&lt;/small>&lt;/td>
+&lt;td>RoboCup Japanese National Committee&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Apr. 2024&lt;/td>
+&lt;td>3rd Place, RoboCup Japan Open 2024 @Home DSPL Technical Challenge&lt;br>&lt;small>For: Task Allocation and Action Planning with Foundation Models Using On-Site Knowledge from Multiple Robots&lt;/small>&lt;/td>
+&lt;td>RoboCup Japan Open 2024 @Home League Organizing Committee&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Feb. 2024&lt;/td>
+&lt;td>Research Encouragement Award FY2023, Graduate School of Information Science and Engineering&lt;br>&lt;small>For: Integrating probabilistic logic and multimodal spatial concepts for efficient robotic object search in home environments&lt;/small>&lt;/td>
+&lt;td>Graduate School of Information Science and Engineering, Ritsumeikan University&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Jan. 2024&lt;/td>
+&lt;td>&lt;a href="http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1646957/" target="_blank" rel="noopener">Encouragement Award, SICE Kansai Chapter&lt;/a>&lt;br>&lt;small>For: Inferring Place-Object Relationships by Integrating Probabilistic Logic and Multimodal Spatial Concepts&lt;/small>&lt;/td>
+&lt;td>SICE Kansai Chapter&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Nov. 2023&lt;/td>
+&lt;td>&lt;a href="http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1593684/" target="_blank" rel="noopener">Excellence Award, 4th Tome R&amp;amp;D Young Researcher Paper Prize&lt;/a>&lt;br>&lt;small>For: Probabilistic Planning by Integrating Probabilistic Logic and Multimodal Spatial Concepts&lt;/small>&lt;/td>
+&lt;td>Tome R&amp;amp;D Inc.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Nov. 2023&lt;/td>
+&lt;td>&lt;a href="https://www.ritsumei.ac.jp/data.jsp?database=R109gcNews&amp;amp;id=328" target="_blank" rel="noopener">Grand Prize, Ritsumeikan University Graduate School Research Proposal Contest 2023&lt;/a>&lt;br>&lt;small>For: Leveraging Large Language Models and Spatial Concept Models for Action Planning of Daily-Life Support Robots&lt;/small>&lt;/td>
+&lt;td>Graduate School Career Path Promotion Office, Ritsumeikan University&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Sep. 2023&lt;/td>
+&lt;td>HSR Community Excellent Paper Award&lt;br>&lt;small>For: Daily-Life Physical Support Tasks from Ambiguous Utterances Based on Knowledge Learned in On-Site Environments&lt;/small>&lt;/td>
+&lt;td>&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>May 2023&lt;/td>
+&lt;td>RoboCup Research Award&lt;br>&lt;small>For: Inferring Place-Object Relationships by Integrating Probabilistic Logic and Multimodal Spatial Concepts&lt;/small>&lt;/td>
+&lt;td>RoboCup Japanese National Committee&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>May 2023&lt;/td>
+&lt;td>2nd Place, RoboCup Japan Open 2023 @Home DSPL Technical Challenge&lt;br>&lt;small>For: Action Planning with Large Language Models Based on Knowledge Acquired in On-Site Environments&lt;/small>&lt;/td>
+&lt;td>RoboCup Japan Open 2023 @Home League Organizing Committee&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Mar. 2023&lt;/td>
+&lt;td>&lt;a href="https://www.ritsumei.ac.jp/news/detail/?id=3079" target="_blank" rel="noopener">1st Place, RoboCup Japan Open 2022 @Home DSPL Technical Challenge&lt;/a>&lt;br>&lt;small>For: Daily-Life Support Tasks from Ambiguous Utterances Based on Knowledge Learned in Home Environments&lt;/small>&lt;/td>
+&lt;td>RoboCup Japan Open 2022 @Home League Organizing Committee&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Mar. 2023&lt;/td>
+&lt;td>Research Encouragement Award FY2022, Graduate School of Information Science and Engineering&lt;br>&lt;small>For: Inferring Place-Object Relationships by Integrating Probabilistic Logic and Multimodal Spatial Concepts&lt;/small>&lt;/td>
+&lt;td>Graduate School of Information Science and Engineering, Ritsumeikan University&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Jan. 2023&lt;/td>
+&lt;td>&lt;a href="https://www.ritsumei.ac.jp/news/detail/?id=3011" target="_blank" rel="noopener">SICE International Young Authors Award (SII 2023)&lt;/a>&lt;br>&lt;small>For: Inferring Place-Object Relationships by Integrating Probabilistic Logic and Multimodal Spatial Concepts&lt;/small>&lt;/td>
+&lt;td>SICE&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Jan. 2023&lt;/td>
+&lt;td>&lt;a href="https://www.ritsumei.ac.jp/news/detail/?id=3011" target="_blank" rel="noopener">Best Paper Award (SII 2023)&lt;/a> (1/187)&lt;br>&lt;small>For: Inferring Place-Object Relationships by Integrating Probabilistic Logic and Multimodal Spatial Concepts&lt;/small>&lt;/td>
+&lt;td>IEEE, SICE&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Nov. 2022&lt;/td>
+&lt;td>Finalist, 3-Minute Speech Contest 2022&lt;br>&lt;small>For: Integrating Commonsense Knowledge and Multimodal Spatial Concepts for Daily-Life Support by Service Robots&lt;/small>&lt;/td>
+&lt;td>Graduate School Career Path Promotion Office, Ritsumeikan University&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Nov. 2022&lt;/td>
+&lt;td>&lt;a href="http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1266730/" target="_blank" rel="noopener">SCREEN Award (Kyoto Qualia Forum 2022 Doctoral Career Messe KYOTO)&lt;/a>&lt;/td>
+&lt;td>SCREEN Holdings Co., Ltd.&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Aug. 2022&lt;/td>
+&lt;td>Poster Presentation Award&lt;br>&lt;small>For: Integrating Probabilistic Logic and Spatial Concept Models for Daily-Life Support by Service Robots&lt;/small>&lt;/td>
+&lt;td>R-GIRO Symbol Emergence Systems Science&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Mar. 2022&lt;/td>
+&lt;td>Fighting Spirit Award (RoboCup Japan Open 2021 @Home League)&lt;/td>
+&lt;td>RoboCup Japan Open 2021 @Home League Organizing Committee&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Mar. 2022&lt;/td>
+&lt;td>2nd Place, RoboCup Japan Open 2021 @Home DSPL Technical Challenge&lt;br>&lt;small>For: Searching for and Manipulating Undefined Objects via Category-Based Probabilistic Inference&lt;/small>&lt;/td>
+&lt;td>RoboCup Japan Open 2021 @Home League Organizing Committee&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Sep. 2021&lt;/td>
+&lt;td>&lt;a href="https://www.ritsumei.ac.jp/news/detail/?id=2328" target="_blank" rel="noopener">WRS Executive Committee Chair&amp;rsquo;s Award (World Robot Summit 2020 Service Category Partner Robot Challenge (Real Space))&lt;/a>&lt;/td>
+&lt;td>WRS Executive Committee&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Dec. 2020&lt;/td>
+&lt;td>Fighting Spirit Award, RoboCup Japan Open 2020 @Home Simulation DSPL&lt;/td>
+&lt;td>RoboCup Japan Open 2020 @Home League Organizing Committee&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Nov. 2020&lt;/td>
+&lt;td>2nd Place, RoboCup Japan Open 2020 @Home Simulation League&lt;/td>
+&lt;td>RoboCup Japanese National Committee&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Nov. 2020&lt;/td>
+&lt;td>Fighting Spirit Award, RoboCup Japan Open 2020 @Home Simulation DSPL (Technical Challenge)&lt;/td>
+&lt;td>RoboCup Japanese National Committee&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Mar. 2020&lt;/td>
+&lt;td>&lt;a href="https://rits-kiyukai.com/%E6%A9%9F%E5%8F%8B%E4%BC%9A%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E7%89%88%E7%AC%AC98%E5%9B%9E%E2%91%A1%E3%80%8C2019%E5%B9%B4%E5%BA%A6%E6%A9%9F%E5%8F%8B%E4%BC%9A/" target="_blank" rel="noopener">Kiyukai Award, Ritsumeikan University Kiyukai (Mechanical Engineering and Robotics Alumni Association)&lt;/a>&lt;/td>
+&lt;td>Ritsumeikan University&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table></description></item><item><title>Research Theme 1 (TBD)</title><link>https://shoichihasegawa.github.io/en/research/theme-1/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/en/research/theme-1/</guid><description>&lt;p>Details of this research theme are coming soon.&lt;/p></description></item><item><title>Resources</title><link>https://shoichihasegawa.github.io/en/resources/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/en/resources/</guid><description>&lt;p>Software, datasets and other materials developed in my research.&lt;/p>
 &lt;h2 id="software">Software&lt;/h2>
 &lt;p>Coming soon (code is available on &lt;a href="https://github.com/Shoichi-Hasegawa0628" target="_blank" rel="noopener">GitHub&lt;/a>).&lt;/p>
 &lt;h2 id="datasets">Datasets&lt;/h2>
