@@ -32,6 +32,12 @@ organizations:
   - name: Kyoto University Graduate School of Informatics, Assistant Technical Staff
     url: https://www.i.kyoto-u.ac.jp/en/
 
+# Logos shown under the affiliations on the home page (site override of resume-biography-3)
+affiliation_logos:
+  - name: Taniguchi Lab, Kyoto University
+    image: /media/logos/taniguchi_lab_logo.png
+    url: https://ses.ist.i.kyoto-u.ac.jp/home-jp/
+
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
 profiles:
@@ -61,10 +67,13 @@ interests:
 education:
   - area: Ph.D. in Engineering (Information Science and Engineering)
     institution: Ritsumeikan University, Apr. 2022 - Sep. 2026
+    lab: '[Interaction Lab](https://www.i.ci.ritsumei.ac.jp/wp/) (Advisor: [Nobutaka Shimada](https://scholar.google.com/citations?user=hMrMYaQAAAAJ&hl=ja)), [Emergent Systems Lab](https://ses.ist.i.kyoto-u.ac.jp/home-jp/) (Advisor: [Tadahiro Taniguchi](https://scholar.google.com/citations?user=dPOCLQEAAAAJ&hl=ja))'
   - area: M.E. in Information Science and Engineering
     institution: Ritsumeikan University, Apr. 2020 - Mar. 2022
+    lab: '[Emergent Systems Lab](https://ses.ist.i.kyoto-u.ac.jp/home-jp/) (Advisor: [Tadahiro Taniguchi](https://scholar.google.com/citations?user=dPOCLQEAAAAJ&hl=ja))'
   - area: B.E. in Robotics, College of Science and Engineering
     institution: Ritsumeikan University, Apr. 2016 - Mar. 2020
+    lab: '[Integrated Sensors and Intelligence Lab](https://www.ritsumei.ac.jp/~skazu/) (Advisor: [Kazuhiro Shimonomura](https://scholar.google.com/citations?user=2dO_tW4AAAAJ&hl=ja))'
 
 # work:
 #   - position: ''
