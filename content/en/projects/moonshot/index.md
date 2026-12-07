@@ -2,6 +2,7 @@
 title: Moonshot R&D Program Goal 1 (ISHIGURO Project)
 summary: I am involved in a project that aims to realize an avatar-symbiotic society where everyone can play an active role without constraints.
 date: 2026-12-01
+logo: /media/logos/moonshot_logo.jpg
 hide_date: true
 reading_time: false
 ---

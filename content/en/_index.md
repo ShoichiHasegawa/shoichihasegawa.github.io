@@ -170,10 +170,14 @@ sections:
       title: '🤝 Outside Activities'
       subtitle: ''
       text: |-
-        - **[OIT-RITS](https://sites.google.com/em.ci.ritsumei.ac.jp/oit-rits-wrs2020/%E3%83%9B%E3%83%BC%E3%83%A0?authuser=0)**:
-          A joint team of Osaka Institute of Technology and Ritsumeikan University that competes in service robot competitions such as RoboCup@Home.
-        - **[RPATH](https://web.rpath-org.workers.dev/en/)**:
-          A Physical AI community founded at Ritsumeikan University, which I lead. Through lightning talks, paper reading groups, hands-on sessions with real robots and robot development projects, members build things that move, regardless of affiliation or year.
+        <div style="display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1.5rem;">
+          <a href="https://sites.google.com/em.ci.ritsumei.ac.jp/oit-rits-wrs2020/%E3%83%9B%E3%83%BC%E3%83%A0?authuser=0" target="_blank" rel="noopener" style="flex-shrink: 0; background: #fff; border-radius: 0.5rem; padding: 0.25rem;"><img src="/media/logos/oitrits_logo.png" alt="OIT-RITS" style="width: 88px; height: 88px; object-fit: contain; margin: 0;"></a>
+          <div><strong><a href="https://sites.google.com/em.ci.ritsumei.ac.jp/oit-rits-wrs2020/%E3%83%9B%E3%83%BC%E3%83%A0?authuser=0" target="_blank" rel="noopener">OIT-RITS</a></strong>: A joint team of Osaka Institute of Technology and Ritsumeikan University that competes in service robot competitions such as RoboCup@Home.</div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1.5rem;">
+          <a href="https://web.rpath-org.workers.dev/en/" target="_blank" rel="noopener" style="flex-shrink: 0; background: #fff; border-radius: 0.5rem; padding: 0.25rem;"><img src="/media/logos/rpath_logo.png" alt="RPATH" style="width: 88px; height: 88px; object-fit: contain; margin: 0;"></a>
+          <div><strong><a href="https://web.rpath-org.workers.dev/en/" target="_blank" rel="noopener">RPATH</a></strong>: A Physical AI community founded at Ritsumeikan University, which I lead. Through lightning talks, paper reading groups, hands-on sessions with real robots and robot development projects, members build things that move, regardless of affiliation or year.</div>
+        </div>
     design:
       columns: '1'
   # - block: resume-awards

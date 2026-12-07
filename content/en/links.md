@@ -9,6 +9,7 @@ reading_time: false
 - **Google Scholar**: papers and citations — [https://scholar.google.com/citations?user=KPxSCJUAAAAJ](https://scholar.google.com/citations?user=KPxSCJUAAAAJ)
 - **ORCID** — [https://orcid.org/0000-0001-9080-902X](https://orcid.org/0000-0001-9080-902X)
 - **GitHub**: public code — [https://github.com/Shoichi-Hasegawa0628](https://github.com/Shoichi-Hasegawa0628)
+- **Speaker Deck**: presentation slides — [https://speakerdeck.com/shoichi_hasegawa](https://speakerdeck.com/shoichi_hasegawa)
 - **X** — [https://x.com/HasegawaShoichi](https://x.com/HasegawaShoichi)
 - **LinkedIn** — [https://www.linkedin.com/in/shoichi-hasegawa-044219232/](https://www.linkedin.com/in/shoichi-hasegawa-044219232/)
 

@@ -171,10 +171,14 @@ sections:
       title: '🤝 学外活動'
       subtitle: ''
       text: |-
-        - **[OIT-RITS](https://sites.google.com/em.ci.ritsumei.ac.jp/oit-rits-wrs2020/%E3%83%9B%E3%83%BC%E3%83%A0?authuser=0)**：
-          大阪工業大学と立命館大学の合同チームです。RoboCup@Home をはじめとするサービスロボット競技会に出場しています。
-        - **[RPATH](https://web.rpath-org.workers.dev/ja/)**：
-          立命館大学発の Physical AI コミュニティで、代表を務めています。LT会・論文輪読会・実機ハンズオン・ロボット開発プロジェクトを通じて、所属や学年を問わず動くものづくりに取り組んでいます。
+        <div style="display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1.5rem;">
+          <a href="https://sites.google.com/em.ci.ritsumei.ac.jp/oit-rits-wrs2020/%E3%83%9B%E3%83%BC%E3%83%A0?authuser=0" target="_blank" rel="noopener" style="flex-shrink: 0; background: #fff; border-radius: 0.5rem; padding: 0.25rem;"><img src="/media/logos/oitrits_logo.png" alt="OIT-RITS" style="width: 88px; height: 88px; object-fit: contain; margin: 0;"></a>
+          <div><strong><a href="https://sites.google.com/em.ci.ritsumei.ac.jp/oit-rits-wrs2020/%E3%83%9B%E3%83%BC%E3%83%A0?authuser=0" target="_blank" rel="noopener">OIT-RITS</a></strong>：大阪工業大学と立命館大学の合同チームです。RoboCup@Home をはじめとするサービスロボット競技会に出場しています。</div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1.5rem;">
+          <a href="https://web.rpath-org.workers.dev/ja/" target="_blank" rel="noopener" style="flex-shrink: 0; background: #fff; border-radius: 0.5rem; padding: 0.25rem;"><img src="/media/logos/rpath_logo.png" alt="RPATH" style="width: 88px; height: 88px; object-fit: contain; margin: 0;"></a>
+          <div><strong><a href="https://web.rpath-org.workers.dev/ja/" target="_blank" rel="noopener">RPATH</a></strong>：立命館大学発の Physical AI コミュニティで、代表を務めています。LT会・論文輪読会・実機ハンズオン・ロボット開発プロジェクトを通じて、所属や学年を問わず動くものづくりに取り組んでいます。</div>
+        </div>
     design:
       columns: '1'
   # - block: resume-awards

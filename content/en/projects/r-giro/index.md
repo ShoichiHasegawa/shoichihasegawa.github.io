@@ -2,6 +2,7 @@
 title: R-GIRO Symbol Emergence Systems Science
 summary: I am involved in the Symbol Emergence Systems Science project of the Ritsumeikan Global Innovation Research Organization (R-GIRO).
 date: 2026-11-30
+logo: /media/logos/rgiro_logo.svg
 hide_date: true
 reading_time: false
 ---
