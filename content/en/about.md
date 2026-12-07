@@ -69,46 +69,23 @@ sections:
   - block: markdown
     id: awards
     content:
-      title: '🏆 Awards'
+      title: '🏆 Selected Awards'
       subtitle: ''
       text: |-
         | Date | Award | Awarded by |
         |---|---|---|
-        | Feb. 2026 | Outstanding Research Award FY2025, Graduate School of Information Science and Engineering<br><small>For: Spatial Concepts-Based Prompts With Large Language Models for Robot Action Planning</small> | Graduate School of Information Science and Engineering, Ritsumeikan University |
-        | Feb. 2026 | Poster Presentation Award<br><small>For: Acquiring Object Ownership Information Based on User Background and Object Usage History Using Large Language Models</small> | R-GIRO Symbol Emergence Systems Science |
-        | Oct. 2025 | Fighting Spirit Award, Ritsumeikan University Graduate School Research Proposal Contest 2025<br><small>For: SpCoRAP: Spatial Concept-Based Prompts and Iterative Feedback for Robot Action Planning Using Large Language Models</small> | Graduate School Career Path Promotion Office, Ritsumeikan University |
-        | Sep. 2025 | Haritake Mukumoto Research Encouragement Award FY2025, Graduate School of Information Science and Engineering | Graduate School of Information Science and Engineering, Ritsumeikan University |
-        | Sep. 2025 | HSR Community Excellent Presentation Award<br><small>For: Task Allocation and Action Planning with Large Language Models Based on On-Site Knowledge of Multiple Robots</small> | RSJ Technical Committee on Intelligent Home Robotics |
-        | Feb. 2025 | Research Encouragement Award FY2024, Graduate School of Information Science and Engineering<br><small>For: Reducing On-Site Learning Costs through Multi-Robot Knowledge Integration and Task Allocation Using Large Language Models</small> | Graduate School of Information Science and Engineering, Ritsumeikan University |
-        | Feb. 2025 | Poster Presentation Award<br><small>For: Reducing On-Site Learning Costs through Multi-Robot Knowledge Integration and Task Allocation Using Large Language Models</small> | R-GIRO Symbol Emergence Systems Science |
-        | Feb. 2025 | Best Poster Presentation Award<br><small>For: Development and Study of an LLM-Based Tool for the Trajectory Equifinality Approach (TEA)</small> | R-GIRO Symbol Emergence Systems Science |
         | Dec. 2024 | [Best Paper Award (IRC 2024)](http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1991096/)<br><small>For: Real-world Instance-specific Image Goal Navigation: Bridging Domain Gaps via Contrastive Learning</small> | IEEE, IRC |
-        | Nov. 2024 | [Excellence Award, Ritsumeikan University Graduate School Research Proposal Contest 2024](https://www.ritsumei.ac.jp/ru_gr/g-career/news/detail/?id=44)<br><small>For: A Service Robot that Understands Ambiguous Instructions Containing Demonstratives in Daily Conversation</small> | Graduate School Career Path Promotion Office, Ritsumeikan University |
-        | Oct. 2024 | [Franklin V. Taylor Memorial Award (Best Paper Award, SMC 2024)](https://www.ieeesmc.org/about-smcs/awards/franklin-v-taylor-memorial-award/)<br><small>For: Pointing Frame Estimation with Audio-Visual Time Series Data for Daily Life Service Robots</small> | IEEE, SMC |
+        | Oct. 2024 | [Franklin V. Taylor Memorial Award (Best Paper Award, SMC 2024)](https://www.ieeesmc.org/about-smcs/awards/franklin-v-taylor-memorial-award/) (1/755)<br><small>For: Pointing Frame Estimation with Audio-Visual Time Series Data for Daily Life Service Robots</small> | IEEE, SMC |
         | Sep. 2024 | [5th Outstanding Research and Technology Award](https://robogaku.jp/news/2024/award2024/ac-kengi.html)<br><small>For: Daily-Life Physical Support Tasks from Ambiguous Utterances Based on Knowledge Learned in On-Site Environments</small> | The Robotics Society of Japan |
-        | Apr. 2024 | RoboCup Research Award<br><small>For: Exophora Resolution of Linguistic Instructions with a Demonstrative based on Real-World Multimodal Information</small> | RoboCup Japanese National Committee |
-        | Apr. 2024 | 3rd Place, RoboCup Japan Open 2024 @Home DSPL Technical Challenge<br><small>For: Task Allocation and Action Planning with Foundation Models Using On-Site Knowledge from Multiple Robots</small> | RoboCup Japan Open 2024 @Home League Organizing Committee |
-        | Feb. 2024 | Research Encouragement Award FY2023, Graduate School of Information Science and Engineering<br><small>For: Integrating probabilistic logic and multimodal spatial concepts for efficient robotic object search in home environments</small> | Graduate School of Information Science and Engineering, Ritsumeikan University |
         | Jan. 2024 | [Encouragement Award, SICE Kansai Chapter](http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1646957/)<br><small>For: Inferring Place-Object Relationships by Integrating Probabilistic Logic and Multimodal Spatial Concepts</small> | SICE Kansai Chapter |
         | Nov. 2023 | [Excellence Award, 4th Tome R&D Young Researcher Paper Prize](http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1593684/)<br><small>For: Probabilistic Planning by Integrating Probabilistic Logic and Multimodal Spatial Concepts</small> | Tome R&D Inc. |
-        | Nov. 2023 | [Grand Prize, Ritsumeikan University Graduate School Research Proposal Contest 2023](https://www.ritsumei.ac.jp/data.jsp?database=R109gcNews&id=328)<br><small>For: Leveraging Large Language Models and Spatial Concept Models for Action Planning of Daily-Life Support Robots</small> | Graduate School Career Path Promotion Office, Ritsumeikan University |
-        | Sep. 2023 | HSR Community Excellent Paper Award<br><small>For: Daily-Life Physical Support Tasks from Ambiguous Utterances Based on Knowledge Learned in On-Site Environments</small> | |
-        | May 2023 | RoboCup Research Award<br><small>For: Inferring Place-Object Relationships by Integrating Probabilistic Logic and Multimodal Spatial Concepts</small> | RoboCup Japanese National Committee |
-        | May 2023 | 2nd Place, RoboCup Japan Open 2023 @Home DSPL Technical Challenge<br><small>For: Action Planning with Large Language Models Based on Knowledge Acquired in On-Site Environments</small> | RoboCup Japan Open 2023 @Home League Organizing Committee |
         | Mar. 2023 | [1st Place, RoboCup Japan Open 2022 @Home DSPL Technical Challenge](https://www.ritsumei.ac.jp/news/detail/?id=3079)<br><small>For: Daily-Life Support Tasks from Ambiguous Utterances Based on Knowledge Learned in Home Environments</small> | RoboCup Japan Open 2022 @Home League Organizing Committee |
-        | Mar. 2023 | Research Encouragement Award FY2022, Graduate School of Information Science and Engineering<br><small>For: Inferring Place-Object Relationships by Integrating Probabilistic Logic and Multimodal Spatial Concepts</small> | Graduate School of Information Science and Engineering, Ritsumeikan University |
         | Jan. 2023 | [SICE International Young Authors Award (SII 2023)](https://www.ritsumei.ac.jp/news/detail/?id=3011)<br><small>For: Inferring Place-Object Relationships by Integrating Probabilistic Logic and Multimodal Spatial Concepts</small> | SICE |
-        | Jan. 2023 | [Best Paper Award (SII 2023)](https://www.ritsumei.ac.jp/news/detail/?id=3011)<br><small>For: Inferring Place-Object Relationships by Integrating Probabilistic Logic and Multimodal Spatial Concepts</small> | IEEE, SICE |
-        | Nov. 2022 | Finalist, 3-Minute Speech Contest 2022<br><small>For: Integrating Commonsense Knowledge and Multimodal Spatial Concepts for Daily-Life Support by Service Robots</small> | Graduate School Career Path Promotion Office, Ritsumeikan University |
+        | Jan. 2023 | [Best Paper Award (SII 2023)](https://www.ritsumei.ac.jp/news/detail/?id=3011) (1/187)<br><small>For: Inferring Place-Object Relationships by Integrating Probabilistic Logic and Multimodal Spatial Concepts</small> | IEEE, SICE |
         | Nov. 2022 | [SCREEN Award (Kyoto Qualia Forum 2022 Doctoral Career Messe KYOTO)](http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1266730/) | SCREEN Holdings Co., Ltd. |
-        | Aug. 2022 | Poster Presentation Award<br><small>For: Integrating Probabilistic Logic and Spatial Concept Models for Daily-Life Support by Service Robots</small> | R-GIRO Symbol Emergence Systems Science |
-        | Mar. 2022 | Fighting Spirit Award (RoboCup Japan Open 2021 @Home League) | RoboCup Japan Open 2021 @Home League Organizing Committee |
-        | Mar. 2022 | 2nd Place, RoboCup Japan Open 2021 @Home DSPL Technical Challenge<br><small>For: Searching for and Manipulating Undefined Objects via Category-Based Probabilistic Inference</small> | RoboCup Japan Open 2021 @Home League Organizing Committee |
         | Sep. 2021 | [WRS Executive Committee Chair's Award (World Robot Summit 2020 Service Category Partner Robot Challenge (Real Space))](https://www.ritsumei.ac.jp/news/detail/?id=2328) | WRS Executive Committee |
-        | Dec. 2020 | Fighting Spirit Award, RoboCup Japan Open 2020 @Home Simulation DSPL | RoboCup Japan Open 2020 @Home League Organizing Committee |
-        | Nov. 2020 | 2nd Place, RoboCup Japan Open 2020 @Home Simulation League | RoboCup Japanese National Committee |
-        | Nov. 2020 | Fighting Spirit Award, RoboCup Japan Open 2020 @Home Simulation DSPL (Technical Challenge) | RoboCup Japanese National Committee |
-        | Mar. 2020 | [Kiyukai Award, Ritsumeikan University Kiyukai (Mechanical Engineering and Robotics Alumni Association)](https://rits-kiyukai.com/%E6%A9%9F%E5%8F%8B%E4%BC%9A%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E7%89%88%E7%AC%AC98%E5%9B%9E%E2%91%A1%E3%80%8C2019%E5%B9%B4%E5%BA%A6%E6%A9%9F%E5%8F%8B%E4%BC%9A/) | Ritsumeikan University |
+
+        For the full list of awards, see [Publications](/en/publications/#awards).
     design:
       columns: '1'
   - block: markdown
