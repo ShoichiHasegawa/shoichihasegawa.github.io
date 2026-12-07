@@ -9,10 +9,9 @@ reading_time: false
 - **Google Scholar**：論文と被引用数 — [https://scholar.google.com/citations?user=KPxSCJUAAAAJ](https://scholar.google.com/citations?user=KPxSCJUAAAAJ)
 - **ORCID** — [https://orcid.org/0000-0001-9080-902X](https://orcid.org/0000-0001-9080-902X)
 - **GitHub**：公開しているコード — [https://github.com/Shoichi-Hasegawa0628](https://github.com/Shoichi-Hasegawa0628)
-- **X** — [https://x.com/chikinpresi](https://x.com/chikinpresi)
+- **X** — [https://x.com/HasegawaShoichi](https://x.com/HasegawaShoichi)
 - **LinkedIn** — [https://www.linkedin.com/in/shoichi-hasegawa-044219232/](https://www.linkedin.com/in/shoichi-hasegawa-044219232/)
 
 ## 所属研究室
 
-- [立命館大学 創発システム研究室](http://www.em.ci.ritsumei.ac.jp/jp/)
-- [立命館大学 インタラクション研究室](https://www.i.ci.ritsumei.ac.jp/wp/)
+- [京都大学 谷口研究室](https://ses.ist.i.kyoto-u.ac.jp/home-jp/)

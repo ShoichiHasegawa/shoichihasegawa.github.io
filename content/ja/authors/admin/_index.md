@@ -29,7 +29,7 @@ role: 専門研究員 / 博士（工学）
 organizations:
   - name: 立命館グローバル・イノベーション研究機構 専門研究員
     url: https://www.ritsumei.ac.jp/rgiro/
-  - name: 京都大学 大学院情報学研究科 技術補佐員
+  - name: 京都大学 情報学研究科 技術補佐員
     url: https://www.i.kyoto-u.ac.jp/
 
 # Social network links
@@ -38,7 +38,7 @@ profiles:
     url: 'mailto:hasegawa.shoichi@em.ci.ritsumei.ac.jp'
     label: メールを送る
   - icon: brands/x
-    url: https://x.com/chikinpresi
+    url: https://x.com/HasegawaShoichi
   - icon: brands/facebook
     url: https://www.facebook.com/profile.php?id=100022703733674&locale=ja_JP
   - icon: brands/github
@@ -91,5 +91,5 @@ languages:
 
 ## 自己紹介
 
-立命館グローバル・イノベーション研究機構の専門研究員です。京都大学 大学院情報学研究科の技術補佐員も兼務しています。
+立命館グローバル・イノベーション研究機構の専門研究員です。京都大学 情報学研究科の技術補佐員も兼務しています。
 2026年に立命館大学大学院 情報理工学研究科 博士後期課程を修了し、博士（工学）を取得しました（指導教員：[谷口忠大 教授](https://www.tanichu.com/)、[島田伸敬 教授](https://researchmap.jp/nobutakashimada)）。

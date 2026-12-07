@@ -101,7 +101,7 @@ sections:
         | Jan. 2023 | [Best Paper Award (SII 2023)](https://www.ritsumei.ac.jp/news/detail/?id=3011)<br><small>For: Inferring Place-Object Relationships by Integrating Probabilistic Logic and Multimodal Spatial Concepts</small> | IEEE, SICE |
         | Nov. 2022 | Finalist, 3-Minute Speech Contest 2022<br><small>For: Integrating Commonsense Knowledge and Multimodal Spatial Concepts for Daily-Life Support by Service Robots</small> | Graduate School Career Path Promotion Office, Ritsumeikan University |
         | Nov. 2022 | [SCREEN Award (Kyoto Qualia Forum 2022 Doctoral Career Messe KYOTO)](http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1266730/) | SCREEN Holdings Co., Ltd. |
-        | Aug. 2022 | Poster Presentation Award | R-GIRO Symbol Emergence Systems Science |
+        | Aug. 2022 | Poster Presentation Award<br><small>For: Integrating Probabilistic Logic and Spatial Concept Models for Daily-Life Support by Service Robots</small> | R-GIRO Symbol Emergence Systems Science |
         | Mar. 2022 | Fighting Spirit Award (RoboCup Japan Open 2021 @Home League) | RoboCup Japan Open 2021 @Home League Organizing Committee |
         | Mar. 2022 | 2nd Place, RoboCup Japan Open 2021 @Home DSPL Technical Challenge<br><small>For: Searching for and Manipulating Undefined Objects via Category-Based Probabilistic Inference</small> | RoboCup Japan Open 2021 @Home League Organizing Committee |
         | Sep. 2021 | [WRS Executive Committee Chair's Award (World Robot Summit 2020 Service Category Partner Robot Challenge (Real Space))](https://www.ritsumei.ac.jp/news/detail/?id=2328) | WRS Executive Committee |

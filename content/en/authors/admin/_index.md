@@ -39,7 +39,7 @@ profiles:
     url: 'mailto:hasegawa.shoichi@em.ci.ritsumei.ac.jp'
     label: E-mail Me
   - icon: brands/x
-    url: https://x.com/chikinpresi
+    url: https://x.com/HasegawaShoichi
   - icon: brands/facebook
     url: https://www.facebook.com/profile.php?id=100022703733674&locale=ja_JP
   - icon: brands/github

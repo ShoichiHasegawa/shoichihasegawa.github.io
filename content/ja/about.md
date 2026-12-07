@@ -23,7 +23,7 @@ sections:
         | 期間 | 所属・職 |
         |---|---|
         | 2026年10月 - 現在 | 立命館大学 立命館グローバル・イノベーション研究機構 専門研究員 |
-        | 2026年5月 - 現在 | 京都大学 大学院情報学研究科 技術補佐員（兼業） |
+        | 2026年5月 - 現在 | 京都大学 情報学研究科 技術補佐員（兼業） |
         | 2026年1月 - 2026年9月 | 立命館大学 立命館グローバル・イノベーション研究機構 リサーチアシスタント |
         | 2023年4月 - 2025年12月 | 立命館大学 総合科学技術研究機構 リサーチアシスタント |
         | 2024年4月 - 2025年3月 | 立命館先進研究アカデミー RARA学生フェロー（JST 次世代研究者挑戦的研究プログラム支援学生） |
@@ -106,7 +106,7 @@ sections:
         | 2023年1月 | [Best Paper Award (SII 2023)](https://www.ritsumei.ac.jp/news/detail/?id=3011)<br><small>対象：Inferring Place-Object Relationships by Integrating Probabilistic Logic and Multimodal Spatial Concepts</small> | IEEE, SICE |
         | 2022年11月 | 2022年度 3分間スピーチコンテスト 決勝戦出場<br><small>対象：サービスロボットによる生活支援のための常識的知識とマルチモーダル場所概念の統合</small> | 立命館大学 大学院キャリアパス推進室 |
         | 2022年11月 | [SCREEN賞（京都クオリアフォーラム2022 博士キャリアメッセ KYOTO）](http://www.em.ci.ritsumei.ac.jp/jp/information/detail/1266730/) | 株式会社SCREENホールディングス |
-        | 2022年8月 | ポスター発表賞 | R-GIRO 記号創発システム科学創成 |
+        | 2022年8月 | ポスター発表賞<br><small>対象：サービスロボットによる生活支援のための確率論理と場所概念モデルの統合</small> | R-GIRO 記号創発システム科学創成 |
         | 2022年3月 | 敢闘賞（ロボカップジャパンオープン2021 @ホームリーグ） | ロボカップジャパンオープン2021 @ホームリーグ実行委員会 |
         | 2022年3月 | RoboCup Japan Open 2021 @Home DSPL Technical Challenge 準優勝<br><small>対象：カテゴリに基づく確率推論による未定義物体の探索と操作</small> | ロボカップジャパンオープン2021 @ホームリーグ実行委員会 |
         | 2021年9月 | [WRS実行委員長賞（World Robot Summit 2020 Service Category Partner Robot Challenge (Real Space)）](https://www.ritsumei.ac.jp/news/detail/?id=2328) | WRS実行委員会 |
