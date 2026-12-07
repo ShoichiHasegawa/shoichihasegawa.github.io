@@ -64,8 +64,11 @@
         プロフィールの `citation_name`（Shoichi Hasegawa）で表示。公開サイトで確認済み
   - [x] 共著者をフルネームに（英語論文14本、researchmap 表記）。About me 受賞表の「対象」追加
         （HSR優秀発表賞2025・ロボカップ研究賞2024/2023・HSR優秀論文賞2023、日英）。公開サイトで確認済み（2026-12-07）
-  - [ ] 段階C 英語：`content/en/publications.md` を同じ構成で作る（未着手）
-    - 今後 `content/ja/about.md` を更新したら `content/en/about.md` も同じように更新する
+  - [x] 段階C 英語（2026-12-07）：`content/en/publications.md` を日本語版と同じ7区分・82件で作成。
+        日本語業績は英訳＋"(in Japanese)"、著者名は「名 姓」。英訳タイトルは researchmap の英語表記 →
+        About me 受賞表の英訳 → 新規英訳の順で採用し、新規英訳・人名の読みはユーザー確認済み。
+        日本語版の「場所概要」→「場所概念」の誤記も修正
+    - 今後 `content/ja/about.md` / `publications.md` を更新したら `content/en/` 側も同じように更新する
 
 ## 次にやること
 - Phase 6 段階3（研究テーマ）：ユーザーから中身を受け取ってから。先に段階4（業績詳細）でも可。
