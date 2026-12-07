@@ -49,6 +49,8 @@ profiles:
     url: https://www.facebook.com/profile.php?id=100022703733674&locale=ja_JP
   - icon: brands/github
     url: https://github.com/Shoichi-Hasegawa0628
+  - icon: brands/speaker-deck
+    url: https://speakerdeck.com/shoichi_hasegawa
   - icon: brands/linkedin
     url: https://www.linkedin.com/in/shoichi-hasegawa-044219232/
   - icon: academicons/google-scholar
