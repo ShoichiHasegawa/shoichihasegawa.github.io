@@ -17,6 +17,14 @@
 {{ $avatar := ($person_page.Resources.ByType "image").GetMatch "*avatar*" }}
 {{ $avatar_shape := site.Params.features.avatar.shape | default "circle" }}
 
+{{/* Dark mode: replace the light-blue hero background with navy (light mode uses the block's design.background) */}}
+<style>
+  html.dark #section-resume-biography-3 .home-section-bg {
+    background-color: #0b1530 !important;
+    background-image: url("{{ "media/stacked-peaks-navy.svg" | relURL }}") !important;
+  }
+</style>
+
 
 <div class="resume-biography px-3 flex flex-col md:flex-row justify-center gap-12">
   <div class="flex-none m-w-[130px] mx-auto md:mx-0">
