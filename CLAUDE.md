@@ -69,6 +69,16 @@
         About me 受賞表の英訳 → 新規英訳の順で採用し、新規英訳・人名の読みはユーザー確認済み。
         日本語版の「場所概要」→「場所概念」の誤記も修正
     - 今後 `content/ja/about.md` / `publications.md` を更新したら `content/en/` 側も同じように更新する
+  - [x] ホーム・About の調整（2026-12-07、公開サイトで確認済み）
+    - X を `https://x.com/HasegawaShoichi` に、「京都大学 情報学研究科」表記に、Link の所属研究室は京大谷口研のみ。
+      Link とホームのアイコンに Speaker Deck を追加（アイコンは `assets/media/icons/brands/speaker-deck.svg`、Simple Icons）
+    - ホームの学歴に研究室・指導教員（プロフィールの `education[].lab`、Markdown）、所属の下に谷口研ロゴ
+      （`affiliation_logos`）。テーマ部品の上書き `layouts/partials/blox/resume-biography-3.html`
+    - ロゴは `static/media/logos/`。学外活動（OIT-RITS, RPATH）は本文の HTML で、研究プロジェクトのカードは
+      各ページの `logo:`（`layouts/partials/views/card.html` の上書き。featured 画像は正方形に切り抜かれ SVG も不可のため）
+    - 学外活動をホームの主要論文の下へ移動し、メニューに追加（`/#activities`、研究プロジェクトの次）
+    - About me の受賞は代表10件（「主な受賞」）、全35件は業績詳細の末尾（`## 受賞 {#awards}`）。
+      SMC 2024 に 1/755、SII 2023 Best Paper に 1/187 を付記
 
 ## 次にやること
 - Phase 6 段階3（研究テーマ）：ユーザーから中身を受け取ってから。先に段階4（業績詳細）でも可。
@@ -84,6 +94,8 @@
 - GitHub API は認証なしだと 1 時間 60 回まで。until ループでポーリングしすぎると止まる。
   反映確認は公開サイトを直接 curl するほうが確実。
 - collection ブロックの `archive.link` も言語接頭辞なしで書く（英語では `/en/` が付く。確認済み）。
+- テーマの CSS はビルド済みなので、上書き部品ではテーマ未使用の Tailwind クラスに頼らずインライン style を使う。
+- 受賞を追加するときは About の「主な受賞」と業績詳細の「受賞」の両方（日英）を確認する。
 - エイリアスは書いたとおりの絶対パスで出る（マルチホストでないので言語接頭辞は付かない）。英語は `/en/...` と書く。
 
 ## 保留・見送り
