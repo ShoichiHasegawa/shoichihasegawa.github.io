@@ -19,6 +19,9 @@ main:
   - name: Projects
     url: /projects/
     weight: 50
+  - name: Outside Activities
+    url: /#activities
+    weight: 55
   - name: Publications
     url: /publications/
     weight: 60

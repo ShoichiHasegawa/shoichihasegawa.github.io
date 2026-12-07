@@ -44,6 +44,9 @@ ja:
       - name: 研究プロジェクト
         url: /projects/
         weight: 50
+      - name: 学外活動
+        url: /#activities
+        weight: 55
       - name: 業績詳細
         url: /publications/
         weight: 60

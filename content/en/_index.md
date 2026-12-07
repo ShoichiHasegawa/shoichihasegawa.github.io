@@ -48,18 +48,6 @@ sections:
 
     design:
       columns: '1'
-  - block: markdown
-    id: activities
-    content:
-      title: '🤝 Outside Activities'
-      subtitle: ''
-      text: |-
-        - **[OIT-RITS](https://sites.google.com/em.ci.ritsumei.ac.jp/oit-rits-wrs2020/%E3%83%9B%E3%83%BC%E3%83%A0?authuser=0)**:
-          A joint team of Osaka Institute of Technology and Ritsumeikan University that competes in service robot competitions such as RoboCup@Home.
-        - **[RPATH](https://web.rpath-org.workers.dev/en/)**:
-          A Physical AI community founded at Ritsumeikan University, which I lead. Through lightning talks, paper reading groups, hands-on sessions with real robots and robot development projects, members build things that move, regardless of affiliation or year.
-    design:
-      columns: '1'
   # - block: markdown
   #   id: publications
   #   content:
@@ -176,6 +164,18 @@ sections:
       spacing:
         # Customize the section spacing. Order is top, right, bottom, left.
         padding: ['80px', '0px', '20px', '0px']
+  - block: markdown
+    id: activities
+    content:
+      title: '🤝 Outside Activities'
+      subtitle: ''
+      text: |-
+        - **[OIT-RITS](https://sites.google.com/em.ci.ritsumei.ac.jp/oit-rits-wrs2020/%E3%83%9B%E3%83%BC%E3%83%A0?authuser=0)**:
+          A joint team of Osaka Institute of Technology and Ritsumeikan University that competes in service robot competitions such as RoboCup@Home.
+        - **[RPATH](https://web.rpath-org.workers.dev/en/)**:
+          A Physical AI community founded at Ritsumeikan University, which I lead. Through lightning talks, paper reading groups, hands-on sessions with real robots and robot development projects, members build things that move, regardless of affiliation or year.
+    design:
+      columns: '1'
   # - block: resume-awards
   #   id: awards
   #   content:
