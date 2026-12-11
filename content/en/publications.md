@@ -159,7 +159,7 @@ Reviewing and major organized sessions and events are listed on the [About me](/
 
 | Date | Activity | Role |
 |---|---|---|
-| Sep. 2026 | Open Forum "Living Together with Robots: Efforts in RoboCup@Home," The 44th Annual Conference of the Robotics Society of Japan (RSJ2026) (co-organized with Akinobu Mizutani, Yoshinobu Hagiwara, Tatsuya Matsushima, Hakaru Tamukoh, and others) | Organizer |
+| Sep. 2026 | Open Forum "Living Together with Robots: Efforts in RoboCup@Home," The 44th Annual Conference of the Robotics Society of Japan (RSJ2026) (Akinobu Mizutani, Shoichi Hasegawa, Yoshiaki Mizuchi, Yoshinobu Hagiwara, Sansei Hori, Sho Ooi, Tatsuya Matsushima, Hakaru Tamukoh) | Organizer |
 | Jul. 2023 | R-GIRO Research Hub: Laboratory Visits at Biwako-Kusatsu Campus, Ritsumeikan University (R-GIRO Symbol Emergence Systems Science) | Organizer |
 | Mar. 2023 | R-GIRO Research Hub: Laboratory Visits at Osaka Ibaraki Campus, Ritsumeikan University (R-GIRO Symbol Emergence Systems Science) | Organizer |
 | Nov. 2022 | R-GIRO Research Hub: Workshop on Writing English Papers (Lecturer: Prof. Atsuko Yamazaki, Digital Hollywood University Graduate School) | Organizer |
