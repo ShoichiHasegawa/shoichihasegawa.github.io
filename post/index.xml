@@ -1,4 +1,36 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Blog | 長谷川 翔一</title><link>https://shoichihasegawa.github.io/post/</link><atom:link href="https://shoichihasegawa.github.io/post/index.xml" rel="self" type="application/rss+xml"/><description>Blog</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>ja</language><lastBuildDate>Fri, 13 Dec 2024 00:00:00 +0000</lastBuildDate><image><url>https://shoichihasegawa.github.io/media/icon_hu7729264130191091259.png</url><title>Blog</title><link>https://shoichihasegawa.github.io/post/</link></image><item><title>🏆 Winner of the Best Paper Award at IEEE IRC 2024</title><link>https://shoichihasegawa.github.io/post/award-sakaguchi-irc2024/</link><pubDate>Fri, 13 Dec 2024 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/post/award-sakaguchi-irc2024/</guid><description>&lt;p>Welcome 👋&lt;/p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Blog | 長谷川 翔一</title><link>https://shoichihasegawa.github.io/post/</link><atom:link href="https://shoichihasegawa.github.io/post/index.xml" rel="self" type="application/rss+xml"/><description>Blog</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>ja</language><lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate><image><url>https://shoichihasegawa.github.io/media/icon_hu7729264130191091259.png</url><title>Blog</title><link>https://shoichihasegawa.github.io/post/</link></image><item><title>🎤 SI2026 でオーガナイズドセッションを開催しました / Organized Session at SI2026</title><link>https://shoichihasegawa.github.io/post/si2026-organized-session/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/post/si2026-organized-session/</guid><description>&lt;p>第27回計測自動制御学会システムインテグレーション部門講演会（SI2026）にて、オーガナイズドセッション
+「&lt;strong>フィジカルAI時代の記号創発システム -現場で学び続けるロボットの実現に向けて-&lt;/strong>」を開催しました。
+長谷川はオーガナイザーとしてセッションの企画・運営を担当し、座長も務めました。
+ご発表・ご参加いただいた皆さま、ありがとうございました。&lt;/p>
+&lt;hr>
+&lt;p>We organized the session &amp;ldquo;&lt;strong>Symbol Emergence Systems in the Era of Physical AI: Toward Robots That Keep Learning in the Field&lt;/strong>&amp;rdquo;
+at the 27th SICE System Integration Division Annual Conference (SI2026).
+Shoichi Hasegawa planned and ran the session as an organizer and also served as a session chair.
+Many thanks to all the presenters and participants!&lt;/p></description></item><item><title>🪧 SI2026 でポスター発表を行いました / Poster Presentation at SI2026</title><link>https://shoichihasegawa.github.io/post/si2026-poster-murata/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/post/si2026-poster-murata/</guid><description>&lt;p>第27回計測自動制御学会システムインテグレーション部門講演会（SI2026）にて、次の研究のポスター発表を行いました。&lt;/p>
+&lt;ul>
+&lt;li>村田健人, &lt;strong>長谷川翔一&lt;/strong>, 谷口彰, 萩原良信, 谷口忠大,
+&amp;ldquo;タスク間依存をもつマルチロボット連携における実行中の異常に対するタスク再割当,&amp;rdquo;
+&lt;em>第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026)&lt;/em>, 2026年12月.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;p>We gave a poster presentation at the 27th SICE System Integration Division Annual Conference (SI2026).&lt;/p>
+&lt;ul>
+&lt;li>Kento Murata, &lt;strong>Shoichi Hasegawa&lt;/strong>, Akira Taniguchi, Yoshinobu Hagiwara, Tadahiro Taniguchi,
+&amp;ldquo;Task Reallocation for Runtime Anomalies in Multi-Robot Cooperation with Inter-Task Dependencies,&amp;rdquo;
+&lt;em>The 27th SICE System Integration Division Annual Conference (SI2026)&lt;/em>, Dec. 2026. (in Japanese)&lt;/li>
+&lt;/ul></description></item><item><title>📄 人工知能学会論文誌に論文が採録されました / Paper Accepted to the Transactions of JSAI</title><link>https://shoichihasegawa.github.io/post/jsai-journal-sugiyama-accepted/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/post/jsai-journal-sugiyama-accepted/</guid><description>&lt;p>次の論文が人工知能学会論文誌に採録されました。&lt;/p>
+&lt;ul>
+&lt;li>杉山 滉平, 遠藤 純音, &lt;strong>長谷川 翔一&lt;/strong>, 中田 友貴, 谷口 彰, 上川 多恵子, 安田 裕子, 谷口 忠大,
+&amp;ldquo;大規模言語モデルによる複線径路等至性モデリングのための作図支援システムの構築,&amp;rdquo;
+&lt;em>人工知能学会論文誌&lt;/em>, 2026年12月（採録決定）.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;p>Our paper has been accepted to the Transactions of the Japanese Society for Artificial Intelligence.&lt;/p>
+&lt;ul>
+&lt;li>Kohei Sugiyama, Sunao Endo, &lt;strong>Shoichi Hasegawa&lt;/strong>, Yuki Inoue Nakata, Akira Taniguchi, Taeko Kamikawa, Yuko Yasuda, Tadahiro Taniguchi,
+&amp;ldquo;Construction of the Drawing Support System for Trajectory Equifinality Modeling by Large Language Models,&amp;rdquo;
+&lt;em>Transactions of the Japanese Society for Artificial Intelligence&lt;/em>, Dec. 2026 (accepted). (in Japanese)&lt;/li>
+&lt;/ul></description></item><item><title>🏆 Winner of the Best Paper Award at IEEE IRC 2024</title><link>https://shoichihasegawa.github.io/post/award-sakaguchi-irc2024/</link><pubDate>Fri, 13 Dec 2024 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/post/award-sakaguchi-irc2024/</guid><description>&lt;p>Welcome 👋&lt;/p>
 &lt;details class="print:hidden xl:hidden" open>
 &lt;summary>目次&lt;/summary>
 &lt;div class="text-sm">

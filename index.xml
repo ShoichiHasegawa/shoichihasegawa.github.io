@@ -1,4 +1,36 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>長谷川 翔一</title><link>https://shoichihasegawa.github.io/</link><atom:link href="https://shoichihasegawa.github.io/index.xml" rel="self" type="application/rss+xml"/><description>長谷川 翔一</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>ja</language><lastBuildDate>Mon, 24 Oct 2022 00:00:00 +0000</lastBuildDate><image><url>https://shoichihasegawa.github.io/media/icon_hu7729264130191091259.png</url><title>長谷川 翔一</title><link>https://shoichihasegawa.github.io/</link></image><item><title>Link</title><link>https://shoichihasegawa.github.io/links/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/links/</guid><description>&lt;ul>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>長谷川 翔一</title><link>https://shoichihasegawa.github.io/</link><atom:link href="https://shoichihasegawa.github.io/index.xml" rel="self" type="application/rss+xml"/><description>長谷川 翔一</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>ja</language><lastBuildDate>Mon, 24 Oct 2022 00:00:00 +0000</lastBuildDate><image><url>https://shoichihasegawa.github.io/media/icon_hu7729264130191091259.png</url><title>長谷川 翔一</title><link>https://shoichihasegawa.github.io/</link></image><item><title>🎤 SI2026 でオーガナイズドセッションを開催しました / Organized Session at SI2026</title><link>https://shoichihasegawa.github.io/post/si2026-organized-session/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/post/si2026-organized-session/</guid><description>&lt;p>第27回計測自動制御学会システムインテグレーション部門講演会（SI2026）にて、オーガナイズドセッション
+「&lt;strong>フィジカルAI時代の記号創発システム -現場で学び続けるロボットの実現に向けて-&lt;/strong>」を開催しました。
+長谷川はオーガナイザーとしてセッションの企画・運営を担当し、座長も務めました。
+ご発表・ご参加いただいた皆さま、ありがとうございました。&lt;/p>
+&lt;hr>
+&lt;p>We organized the session &amp;ldquo;&lt;strong>Symbol Emergence Systems in the Era of Physical AI: Toward Robots That Keep Learning in the Field&lt;/strong>&amp;rdquo;
+at the 27th SICE System Integration Division Annual Conference (SI2026).
+Shoichi Hasegawa planned and ran the session as an organizer and also served as a session chair.
+Many thanks to all the presenters and participants!&lt;/p></description></item><item><title>🪧 SI2026 でポスター発表を行いました / Poster Presentation at SI2026</title><link>https://shoichihasegawa.github.io/post/si2026-poster-murata/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/post/si2026-poster-murata/</guid><description>&lt;p>第27回計測自動制御学会システムインテグレーション部門講演会（SI2026）にて、次の研究のポスター発表を行いました。&lt;/p>
+&lt;ul>
+&lt;li>村田健人, &lt;strong>長谷川翔一&lt;/strong>, 谷口彰, 萩原良信, 谷口忠大,
+&amp;ldquo;タスク間依存をもつマルチロボット連携における実行中の異常に対するタスク再割当,&amp;rdquo;
+&lt;em>第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026)&lt;/em>, 2026年12月.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;p>We gave a poster presentation at the 27th SICE System Integration Division Annual Conference (SI2026).&lt;/p>
+&lt;ul>
+&lt;li>Kento Murata, &lt;strong>Shoichi Hasegawa&lt;/strong>, Akira Taniguchi, Yoshinobu Hagiwara, Tadahiro Taniguchi,
+&amp;ldquo;Task Reallocation for Runtime Anomalies in Multi-Robot Cooperation with Inter-Task Dependencies,&amp;rdquo;
+&lt;em>The 27th SICE System Integration Division Annual Conference (SI2026)&lt;/em>, Dec. 2026. (in Japanese)&lt;/li>
+&lt;/ul></description></item><item><title>📄 人工知能学会論文誌に論文が採録されました / Paper Accepted to the Transactions of JSAI</title><link>https://shoichihasegawa.github.io/post/jsai-journal-sugiyama-accepted/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/post/jsai-journal-sugiyama-accepted/</guid><description>&lt;p>次の論文が人工知能学会論文誌に採録されました。&lt;/p>
+&lt;ul>
+&lt;li>杉山 滉平, 遠藤 純音, &lt;strong>長谷川 翔一&lt;/strong>, 中田 友貴, 谷口 彰, 上川 多恵子, 安田 裕子, 谷口 忠大,
+&amp;ldquo;大規模言語モデルによる複線径路等至性モデリングのための作図支援システムの構築,&amp;rdquo;
+&lt;em>人工知能学会論文誌&lt;/em>, 2026年12月（採録決定）.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;p>Our paper has been accepted to the Transactions of the Japanese Society for Artificial Intelligence.&lt;/p>
+&lt;ul>
+&lt;li>Kohei Sugiyama, Sunao Endo, &lt;strong>Shoichi Hasegawa&lt;/strong>, Yuki Inoue Nakata, Akira Taniguchi, Taeko Kamikawa, Yuko Yasuda, Tadahiro Taniguchi,
+&amp;ldquo;Construction of the Drawing Support System for Trajectory Equifinality Modeling by Large Language Models,&amp;rdquo;
+&lt;em>Transactions of the Japanese Society for Artificial Intelligence&lt;/em>, Dec. 2026 (accepted). (in Japanese)&lt;/li>
+&lt;/ul></description></item><item><title>Link</title><link>https://shoichihasegawa.github.io/links/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/links/</guid><description>&lt;ul>
 &lt;li>&lt;strong>researchmap&lt;/strong>：研究業績の一覧 — &lt;a href="https://researchmap.jp/shoichi_hasegawa" target="_blank" rel="noopener">https://researchmap.jp/shoichi_hasegawa&lt;/a>&lt;/li>
 &lt;li>&lt;strong>Google Scholar&lt;/strong>：論文と被引用数 — &lt;a href="https://scholar.google.com/citations?user=KPxSCJUAAAAJ" target="_blank" rel="noopener">https://scholar.google.com/citations?user=KPxSCJUAAAAJ&lt;/a>&lt;/li>
 &lt;li>&lt;strong>ORCID&lt;/strong> — &lt;a href="https://orcid.org/0000-0001-9080-902X" target="_blank" rel="noopener">https://orcid.org/0000-0001-9080-902X&lt;/a>&lt;/li>
@@ -310,6 +342,116 @@
 &lt;td>2020年3月&lt;/td>
 &lt;td>&lt;a href="https://rits-kiyukai.com/%E6%A9%9F%E5%8F%8B%E4%BC%9A%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E7%89%88%E7%AC%AC98%E5%9B%9E%E2%91%A1%E3%80%8C2019%E5%B9%B4%E5%BA%A6%E6%A9%9F%E5%8F%8B%E4%BC%9A/" target="_blank" rel="noopener">立命館大学機友会 機友会賞&lt;/a>&lt;/td>
 &lt;td>立命館大学&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="contributions">学術貢献活動&lt;/h2>
+&lt;p>査読とオーガナイズドセッション等の主な活動は &lt;a href="https://shoichihasegawa.github.io/about/#contributions">About me&lt;/a> に載せています。&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>年月&lt;/th>
+&lt;th>活動&lt;/th>
+&lt;th>役割&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>2026年9月&lt;/td>
+&lt;td>第44回日本ロボット学会学術講演会 (RSJ2026) オープンフォーラム「人とロボットがともに暮らす－RoboCup@Homeのとりくみ－」（水谷彰伸，長谷川翔一，水地良明，萩原良信，堀三晟，大井翔，松嶋達也，田向権）&lt;/td>
+&lt;td>企画・運営&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>2023年7月&lt;/td>
+&lt;td>R-GIRO研究拠点：立命館大学琵琶湖草津キャンパス研究室訪問企画（R-GIRO「記号創発システム科学創成」）&lt;/td>
+&lt;td>企画・運営&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>2023年3月&lt;/td>
+&lt;td>R-GIRO研究拠点：立命館大学大阪いばらきキャンパス研究室訪問企画（R-GIRO「記号創発システム科学創成」）&lt;/td>
+&lt;td>企画・運営&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>2022年11月&lt;/td>
+&lt;td>R-GIRO研究拠点：英論文の書き方講座（講師：山崎敦子先生（デジタルハリウッド大学大学院））&lt;/td>
+&lt;td>企画・運営&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>2022年11月&lt;/td>
+&lt;td>R-GIRO研究拠点：2022年度R-GIRO若手交流会（立命館大学 琵琶湖草津キャンパス）&lt;/td>
+&lt;td>企画・運営&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>2022年10月&lt;/td>
+&lt;td>IROS2022 Lab Visit（立命館大学 琵琶湖草津キャンパス）&lt;/td>
+&lt;td>企画・運営&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>2019年10月 - 2022年3月&lt;/td>
+&lt;td>立命館大学 理工学部 工作センター（スタッフ勤務）&lt;/td>
+&lt;td>その他&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="outreach">社会貢献活動&lt;/h2>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>年月&lt;/th>
+&lt;th>活動&lt;/th>
+&lt;th>役割&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>2026年8月&lt;/td>
+&lt;td>京都大学オープンキャンパス2026（京都大学）&lt;/td>
+&lt;td>運営参加・支援&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>2023年12月&lt;/td>
+&lt;td>SpCoRAP：大規模言語モデルと場所概念モデルによる生活支援ロボットの行動計画（東京大学 松尾研究室 Advent Calendar 2023「基盤モデル×Robotics」）&lt;/td>
+&lt;td>運営参加・支援&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>2023年9月&lt;/td>
+&lt;td>EMFUTECH 学生の立命館大学 創発システム研究室訪問（株式会社MIRAI Innovation研究所）&lt;/td>
+&lt;td>運営参加・支援&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>2023年8月&lt;/td>
+&lt;td>2023年度 立命館大学 情報理工学部 オープンキャンパス&lt;/td>
+&lt;td>運営参加・支援&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>2023年7月&lt;/td>
+&lt;td>【Sciurus17活用事例紹介】立命館大学 萩原先生 特別インタビュー（後編）（RT Robot Shop）&lt;/td>
+&lt;td>取材協力&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>2023年6月&lt;/td>
+&lt;td>EMFUTECH 学生の立命館大学 創発システム研究室訪問（株式会社MIRAI Innovation研究所）&lt;/td>
+&lt;td>運営参加・支援&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>2022年12月&lt;/td>
+&lt;td>Housekeep：人間嗜好のデータセットと大規模モデルの活用による片付けタスクの遂行（東京大学 松尾研究室 Advent Calendar 2022「基盤モデル×Robotics」）&lt;/td>
+&lt;td>運営参加・支援&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>2022年6月&lt;/td>
+&lt;td>家庭用ロボットを支える技術について知ろう（立命館宇治中学校 中3 BKC研修）&lt;/td>
+&lt;td>講師&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>2021年3月&lt;/td>
+&lt;td>IROS2020参加記（新学術領域研究「人工知能と脳科学」ニュースレター9号）&lt;/td>
+&lt;td>報告書執筆&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>2020年4月&lt;/td>
+&lt;td>機友会ニュースデジタル版 第98回「2019年度機友会賞受賞者の方から受賞の感想」（立命館大学機友会）&lt;/td>
+&lt;td>寄稿&lt;/td>
 &lt;/tr>
 &lt;/tbody>
 &lt;/table></description></item><item><title>研究テーマ1（仮）</title><link>https://shoichihasegawa.github.io/research/theme-1/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/research/theme-1/</guid><description>&lt;p>この研究テーマの詳細は準備中です。&lt;/p></description></item><item><title>R-GIRO 記号創発システム科学</title><link>https://shoichihasegawa.github.io/projects/r-giro/</link><pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/projects/r-giro/</guid><description>&lt;p>立命館グローバル・イノベーション研究機構（R-GIRO）の研究プロジェクト「記号創発システム科学」に参画し、

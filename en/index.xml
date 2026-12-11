@@ -1,4 +1,36 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Shoichi Hasegawa</title><link>https://shoichihasegawa.github.io/en/</link><atom:link href="https://shoichihasegawa.github.io/en/index.xml" rel="self" type="application/rss+xml"/><description>Shoichi Hasegawa</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 24 Oct 2022 00:00:00 +0000</lastBuildDate><image><url>https://shoichihasegawa.github.io/media/icon_hu7729264130191091259.png</url><title>Shoichi Hasegawa</title><link>https://shoichihasegawa.github.io/en/</link></image><item><title>Links</title><link>https://shoichihasegawa.github.io/en/links/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/en/links/</guid><description>&lt;ul>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Shoichi Hasegawa</title><link>https://shoichihasegawa.github.io/en/</link><atom:link href="https://shoichihasegawa.github.io/en/index.xml" rel="self" type="application/rss+xml"/><description>Shoichi Hasegawa</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Mon, 24 Oct 2022 00:00:00 +0000</lastBuildDate><image><url>https://shoichihasegawa.github.io/media/icon_hu7729264130191091259.png</url><title>Shoichi Hasegawa</title><link>https://shoichihasegawa.github.io/en/</link></image><item><title>🎤 SI2026 でオーガナイズドセッションを開催しました / Organized Session at SI2026</title><link>https://shoichihasegawa.github.io/en/post/si2026-organized-session/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/en/post/si2026-organized-session/</guid><description>&lt;p>第27回計測自動制御学会システムインテグレーション部門講演会（SI2026）にて、オーガナイズドセッション
+「&lt;strong>フィジカルAI時代の記号創発システム -現場で学び続けるロボットの実現に向けて-&lt;/strong>」を開催しました。
+長谷川はオーガナイザーとしてセッションの企画・運営を担当し、座長も務めました。
+ご発表・ご参加いただいた皆さま、ありがとうございました。&lt;/p>
+&lt;hr>
+&lt;p>We organized the session &amp;ldquo;&lt;strong>Symbol Emergence Systems in the Era of Physical AI: Toward Robots That Keep Learning in the Field&lt;/strong>&amp;rdquo;
+at the 27th SICE System Integration Division Annual Conference (SI2026).
+Shoichi Hasegawa planned and ran the session as an organizer and also served as a session chair.
+Many thanks to all the presenters and participants!&lt;/p></description></item><item><title>🪧 SI2026 でポスター発表を行いました / Poster Presentation at SI2026</title><link>https://shoichihasegawa.github.io/en/post/si2026-poster-murata/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/en/post/si2026-poster-murata/</guid><description>&lt;p>第27回計測自動制御学会システムインテグレーション部門講演会（SI2026）にて、次の研究のポスター発表を行いました。&lt;/p>
+&lt;ul>
+&lt;li>村田健人, &lt;strong>長谷川翔一&lt;/strong>, 谷口彰, 萩原良信, 谷口忠大,
+&amp;ldquo;タスク間依存をもつマルチロボット連携における実行中の異常に対するタスク再割当,&amp;rdquo;
+&lt;em>第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026)&lt;/em>, 2026年12月.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;p>We gave a poster presentation at the 27th SICE System Integration Division Annual Conference (SI2026).&lt;/p>
+&lt;ul>
+&lt;li>Kento Murata, &lt;strong>Shoichi Hasegawa&lt;/strong>, Akira Taniguchi, Yoshinobu Hagiwara, Tadahiro Taniguchi,
+&amp;ldquo;Task Reallocation for Runtime Anomalies in Multi-Robot Cooperation with Inter-Task Dependencies,&amp;rdquo;
+&lt;em>The 27th SICE System Integration Division Annual Conference (SI2026)&lt;/em>, Dec. 2026. (in Japanese)&lt;/li>
+&lt;/ul></description></item><item><title>📄 人工知能学会論文誌に論文が採録されました / Paper Accepted to the Transactions of JSAI</title><link>https://shoichihasegawa.github.io/en/post/jsai-journal-sugiyama-accepted/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/en/post/jsai-journal-sugiyama-accepted/</guid><description>&lt;p>次の論文が人工知能学会論文誌に採録されました。&lt;/p>
+&lt;ul>
+&lt;li>杉山 滉平, 遠藤 純音, &lt;strong>長谷川 翔一&lt;/strong>, 中田 友貴, 谷口 彰, 上川 多恵子, 安田 裕子, 谷口 忠大,
+&amp;ldquo;大規模言語モデルによる複線径路等至性モデリングのための作図支援システムの構築,&amp;rdquo;
+&lt;em>人工知能学会論文誌&lt;/em>, 2026年12月（採録決定）.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;p>Our paper has been accepted to the Transactions of the Japanese Society for Artificial Intelligence.&lt;/p>
+&lt;ul>
+&lt;li>Kohei Sugiyama, Sunao Endo, &lt;strong>Shoichi Hasegawa&lt;/strong>, Yuki Inoue Nakata, Akira Taniguchi, Taeko Kamikawa, Yuko Yasuda, Tadahiro Taniguchi,
+&amp;ldquo;Construction of the Drawing Support System for Trajectory Equifinality Modeling by Large Language Models,&amp;rdquo;
+&lt;em>Transactions of the Japanese Society for Artificial Intelligence&lt;/em>, Dec. 2026 (accepted). (in Japanese)&lt;/li>
+&lt;/ul></description></item><item><title>Links</title><link>https://shoichihasegawa.github.io/en/links/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/en/links/</guid><description>&lt;ul>
 &lt;li>&lt;strong>researchmap&lt;/strong>: list of research achievements — &lt;a href="https://researchmap.jp/shoichi_hasegawa" target="_blank" rel="noopener">https://researchmap.jp/shoichi_hasegawa&lt;/a>&lt;/li>
 &lt;li>&lt;strong>Google Scholar&lt;/strong>: papers and citations — &lt;a href="https://scholar.google.com/citations?user=KPxSCJUAAAAJ" target="_blank" rel="noopener">https://scholar.google.com/citations?user=KPxSCJUAAAAJ&lt;/a>&lt;/li>
 &lt;li>&lt;strong>ORCID&lt;/strong> — &lt;a href="https://orcid.org/0000-0001-9080-902X" target="_blank" rel="noopener">https://orcid.org/0000-0001-9080-902X&lt;/a>&lt;/li>
@@ -305,6 +337,116 @@ Titles of works written in Japanese are translated into English and marked &amp;
 &lt;td>Mar. 2020&lt;/td>
 &lt;td>&lt;a href="https://rits-kiyukai.com/%E6%A9%9F%E5%8F%8B%E4%BC%9A%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E7%89%88%E7%AC%AC98%E5%9B%9E%E2%91%A1%E3%80%8C2019%E5%B9%B4%E5%BA%A6%E6%A9%9F%E5%8F%8B%E4%BC%9A/" target="_blank" rel="noopener">Kiyukai Award, Ritsumeikan University Kiyukai (Mechanical Engineering and Robotics Alumni Association)&lt;/a>&lt;/td>
 &lt;td>Ritsumeikan University&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="contributions">Academic Service&lt;/h2>
+&lt;p>Reviewing and major organized sessions and events are listed on the &lt;a href="https://shoichihasegawa.github.io/en/about/#contributions">About me&lt;/a> page.&lt;/p>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Date&lt;/th>
+&lt;th>Activity&lt;/th>
+&lt;th>Role&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>Sep. 2026&lt;/td>
+&lt;td>Open Forum &amp;ldquo;Living Together with Robots: Efforts in RoboCup@Home,&amp;rdquo; The 44th Annual Conference of the Robotics Society of Japan (RSJ2026) (Akinobu Mizutani, Shoichi Hasegawa, Yoshiaki Mizuchi, Yoshinobu Hagiwara, Sansei Hori, Sho Ooi, Tatsuya Matsushima, Hakaru Tamukoh)&lt;/td>
+&lt;td>Organizer&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Jul. 2023&lt;/td>
+&lt;td>R-GIRO Research Hub: Laboratory Visits at Biwako-Kusatsu Campus, Ritsumeikan University (R-GIRO Symbol Emergence Systems Science)&lt;/td>
+&lt;td>Organizer&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Mar. 2023&lt;/td>
+&lt;td>R-GIRO Research Hub: Laboratory Visits at Osaka Ibaraki Campus, Ritsumeikan University (R-GIRO Symbol Emergence Systems Science)&lt;/td>
+&lt;td>Organizer&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Nov. 2022&lt;/td>
+&lt;td>R-GIRO Research Hub: Workshop on Writing English Papers (Lecturer: Prof. Atsuko Yamazaki, Digital Hollywood University Graduate School)&lt;/td>
+&lt;td>Organizer&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Nov. 2022&lt;/td>
+&lt;td>R-GIRO Research Hub: FY2022 R-GIRO Young Researchers Exchange Meeting (Biwako-Kusatsu Campus, Ritsumeikan University)&lt;/td>
+&lt;td>Organizer&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Oct. 2022&lt;/td>
+&lt;td>IROS2022 Lab Visit (Biwako-Kusatsu Campus, Ritsumeikan University)&lt;/td>
+&lt;td>Organizer&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Oct. 2019 - Mar. 2022&lt;/td>
+&lt;td>Staff, Machining Center, College of Science and Engineering, Ritsumeikan University&lt;/td>
+&lt;td>Other&lt;/td>
+&lt;/tr>
+&lt;/tbody>
+&lt;/table>
+&lt;h2 id="outreach">Outreach&lt;/h2>
+&lt;table>
+&lt;thead>
+&lt;tr>
+&lt;th>Date&lt;/th>
+&lt;th>Activity&lt;/th>
+&lt;th>Role&lt;/th>
+&lt;/tr>
+&lt;/thead>
+&lt;tbody>
+&lt;tr>
+&lt;td>Aug. 2026&lt;/td>
+&lt;td>Kyoto University Open Campus 2026 (Kyoto University)&lt;/td>
+&lt;td>Organizing support&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Dec. 2023&lt;/td>
+&lt;td>SpCoRAP: Action Planning for Daily-Life Support Robots with Large Language Models and Spatial Concept Models (Matsuo Lab, The University of Tokyo, Advent Calendar 2023 &amp;ldquo;Foundation Models × Robotics&amp;rdquo;)&lt;/td>
+&lt;td>Organizing support&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Sep. 2023&lt;/td>
+&lt;td>Visit of EMFUTECH students to the Emergent Systems Laboratory, Ritsumeikan University (MIRAI Innovation Research Institute)&lt;/td>
+&lt;td>Organizing support&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Aug. 2023&lt;/td>
+&lt;td>Open Campus 2023, College of Information Science and Engineering, Ritsumeikan University&lt;/td>
+&lt;td>Organizing support&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Jul. 2023&lt;/td>
+&lt;td>[Sciurus17 Use Case] Special Interview with Prof. Hagiwara, Ritsumeikan University (Part 2) (RT Robot Shop)&lt;/td>
+&lt;td>Interviewee support&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Jun. 2023&lt;/td>
+&lt;td>Visit of EMFUTECH students to the Emergent Systems Laboratory, Ritsumeikan University (MIRAI Innovation Research Institute)&lt;/td>
+&lt;td>Organizing support&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Dec. 2022&lt;/td>
+&lt;td>Housekeep: Tidying Tasks Using a Human Preference Dataset and Large Models (Matsuo Lab, The University of Tokyo, Advent Calendar 2022 &amp;ldquo;Foundation Models × Robotics&amp;rdquo;)&lt;/td>
+&lt;td>Organizing support&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Jun. 2022&lt;/td>
+&lt;td>Learning About Technologies Behind Domestic Robots (BKC study program for 9th-grade students, Ritsumeikan Uji Junior High School)&lt;/td>
+&lt;td>Lecturer&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Mar. 2021&lt;/td>
+&lt;td>IROS2020 Participation Report (Newsletter No. 9, Grant-in-Aid for Scientific Research on Innovative Areas &amp;ldquo;Artificial Intelligence and Brain Science&amp;rdquo;)&lt;/td>
+&lt;td>Report writing&lt;/td>
+&lt;/tr>
+&lt;tr>
+&lt;td>Apr. 2020&lt;/td>
+&lt;td>Kiyukai News Digital Edition No. 98, &amp;ldquo;Comments from the FY2019 Kiyukai Award Recipients&amp;rdquo; (Ritsumeikan University Kiyukai)&lt;/td>
+&lt;td>Contribution&lt;/td>
 &lt;/tr>
 &lt;/tbody>
 &lt;/table></description></item><item><title>Research Theme 1 (TBD)</title><link>https://shoichihasegawa.github.io/en/research/theme-1/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/en/research/theme-1/</guid><description>&lt;p>Details of this research theme are coming soon.&lt;/p></description></item><item><title>Resources</title><link>https://shoichihasegawa.github.io/en/resources/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/en/resources/</guid><description>&lt;p>Software, datasets and other materials developed in my research.&lt;/p>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Multi-Robot Collaboration | 長谷川 翔一</title><link>https://shoichihasegawa.github.io/tags/multi-robot-collaboration/</link><atom:link href="https://shoichihasegawa.github.io/tags/multi-robot-collaboration/index.xml" rel="self" type="application/rss+xml"/><description>Multi-Robot Collaboration</description><generator>Hugo Blox Builder (https://hugoblox.com)</generator><language>ja</language><lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate><image><url>https://shoichihasegawa.github.io/media/icon_hu7729264130191091259.png</url><title>Multi-Robot Collaboration</title><link>https://shoichihasegawa.github.io/tags/multi-robot-collaboration/</link></image><item><title>🪧 SI2026 でポスター発表を行いました / Poster Presentation at SI2026</title><link>https://shoichihasegawa.github.io/post/si2026-poster-murata/</link><pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate><guid>https://shoichihasegawa.github.io/post/si2026-poster-murata/</guid><description>&lt;p>第27回計測自動制御学会システムインテグレーション部門講演会（SI2026）にて、次の研究のポスター発表を行いました。&lt;/p>
+&lt;ul>
+&lt;li>村田健人, &lt;strong>長谷川翔一&lt;/strong>, 谷口彰, 萩原良信, 谷口忠大,
+&amp;ldquo;タスク間依存をもつマルチロボット連携における実行中の異常に対するタスク再割当,&amp;rdquo;
+&lt;em>第27回計測自動制御学会システムインテグレーション部門講演会 (SI2026)&lt;/em>, 2026年12月.&lt;/li>
+&lt;/ul>
+&lt;hr>
+&lt;p>We gave a poster presentation at the 27th SICE System Integration Division Annual Conference (SI2026).&lt;/p>
+&lt;ul>
+&lt;li>Kento Murata, &lt;strong>Shoichi Hasegawa&lt;/strong>, Akira Taniguchi, Yoshinobu Hagiwara, Tadahiro Taniguchi,
+&amp;ldquo;Task Reallocation for Runtime Anomalies in Multi-Robot Cooperation with Inter-Task Dependencies,&amp;rdquo;
+&lt;em>The 27th SICE System Integration Division Annual Conference (SI2026)&lt;/em>, Dec. 2026. (in Japanese)&lt;/li>
+&lt;/ul></description></item></channel></rss>
