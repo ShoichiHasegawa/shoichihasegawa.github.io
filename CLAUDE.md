@@ -80,6 +80,11 @@
     - About me の受賞は代表10件（「主な受賞」）、全35件は業績詳細の末尾（`## 受賞 {#awards}`）。
       SMC 2024 に 1/755、SII 2023 Best Paper に 1/187 を付記
 
+  - [x] 学術・社会貢献活動とブログ（2026-12-12、公開サイトで確認済み）：About me の「社会貢献活動」を業績詳細の末尾
+        （`## 社会貢献活動 {#outreach}`）へ移動。About me に「🤝 学術貢献活動」（査読先を件数付きで／OS・研究会・イベントの企画）、
+        その他の学術貢献は業績詳細の `## 学術貢献活動 {#contributions}`。API は `academic_contribution` / `social_contribution`。
+        Blog に日英併記の3記事（`content/en/post/si2026-organized-session`、`si2026-poster-murata`、`jsai-journal-sugiyama-accepted`）
+
 ## 次にやること
 - Phase 6 段階3（研究テーマ）：ユーザーから中身を受け取ってから。先に段階4（業績詳細）でも可。
   日本語と英語（`content/en/research/` など）の両方に入れる。
@@ -89,7 +94,8 @@
       `assets/media/stacked-peaks-light.svg`、`css_class: dark` を外した（日英）。ダークモードは
       上書き部品 `resume-biography-3.html` 内の `<style>` で紺（`static/media/stacked-peaks-navy.svg`）に差し替え
 - [ ] 研究について：内容が決まり次第修正
-- [ ] お知らせ：IRC を削除し、SI2026 の発表・SI2026 の OS・杉山論文採択・弓削田論文採択を記載
+- [ ] お知らせ：弓削田論文採択の記事を追加（SI2026 の OS・SI2026 のポスター発表・杉山論文採択は 2026-12-12 に記事化済み。
+      ホームは3件表示なので IRC は押し出されて非表示に）
 - [ ] 研究テーマ：内容が決まり次第追記・修正
 - [ ] 研究プロジェクト：内容が決まり次第追記・修正
 - [ ] リソース、Link：内容が決まり次第追記・修正
