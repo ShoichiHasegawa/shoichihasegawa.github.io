@@ -152,3 +152,32 @@ Titles of works written in Japanese are translated into English and marked "(in 
 | Nov. 2020 | 2nd Place, RoboCup Japan Open 2020 @Home Simulation League | RoboCup Japanese National Committee |
 | Nov. 2020 | Fighting Spirit Award, RoboCup Japan Open 2020 @Home Simulation DSPL (Technical Challenge) | RoboCup Japanese National Committee |
 | Mar. 2020 | [Kiyukai Award, Ritsumeikan University Kiyukai (Mechanical Engineering and Robotics Alumni Association)](https://rits-kiyukai.com/%E6%A9%9F%E5%8F%8B%E4%BC%9A%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E7%89%88%E7%AC%AC98%E5%9B%9E%E2%91%A1%E3%80%8C2019%E5%B9%B4%E5%BA%A6%E6%A9%9F%E5%8F%8B%E4%BC%9A/) | Ritsumeikan University |
+
+## Academic Service {#contributions}
+
+Reviewing and major organized sessions and events are listed on the [About me](/en/about/#contributions) page.
+
+| Date | Activity | Role |
+|---|---|---|
+| Sep. 2026 | Open Forum "Living Together with Robots: Efforts in RoboCup@Home," The 44th Annual Conference of the Robotics Society of Japan (RSJ2026) (co-organized with Akinobu Mizutani, Yoshinobu Hagiwara, Tatsuya Matsushima, Hakaru Tamukoh, and others) | Organizer |
+| Jul. 2023 | R-GIRO Research Hub: Laboratory Visits at Biwako-Kusatsu Campus, Ritsumeikan University (R-GIRO Symbol Emergence Systems Science) | Organizer |
+| Mar. 2023 | R-GIRO Research Hub: Laboratory Visits at Osaka Ibaraki Campus, Ritsumeikan University (R-GIRO Symbol Emergence Systems Science) | Organizer |
+| Nov. 2022 | R-GIRO Research Hub: Workshop on Writing English Papers (Lecturer: Prof. Atsuko Yamazaki, Digital Hollywood University Graduate School) | Organizer |
+| Nov. 2022 | R-GIRO Research Hub: FY2022 R-GIRO Young Researchers Exchange Meeting (Biwako-Kusatsu Campus, Ritsumeikan University) | Organizer |
+| Oct. 2022 | IROS2022 Lab Visit (Biwako-Kusatsu Campus, Ritsumeikan University) | Organizer |
+| Oct. 2019 - Mar. 2022 | Staff, Machining Center, College of Science and Engineering, Ritsumeikan University | Other |
+
+## Outreach {#outreach}
+
+| Date | Activity | Role |
+|---|---|---|
+| Aug. 2026 | Kyoto University Open Campus 2026 (Kyoto University) | Organizing support |
+| Dec. 2023 | SpCoRAP: Action Planning for Daily-Life Support Robots with Large Language Models and Spatial Concept Models (Matsuo Lab, The University of Tokyo, Advent Calendar 2023 "Foundation Models × Robotics") | Organizing support |
+| Sep. 2023 | Visit of EMFUTECH students to the Emergent Systems Laboratory, Ritsumeikan University (MIRAI Innovation Research Institute) | Organizing support |
+| Aug. 2023 | Open Campus 2023, College of Information Science and Engineering, Ritsumeikan University | Organizing support |
+| Jul. 2023 | [Sciurus17 Use Case] Special Interview with Prof. Hagiwara, Ritsumeikan University (Part 2) (RT Robot Shop) | Interviewee support |
+| Jun. 2023 | Visit of EMFUTECH students to the Emergent Systems Laboratory, Ritsumeikan University (MIRAI Innovation Research Institute) | Organizing support |
+| Dec. 2022 | Housekeep: Tidying Tasks Using a Human Preference Dataset and Large Models (Matsuo Lab, The University of Tokyo, Advent Calendar 2022 "Foundation Models × Robotics") | Organizing support |
+| Jun. 2022 | Learning About Technologies Behind Domestic Robots (BKC study program for 9th-grade students, Ritsumeikan Uji Junior High School) | Lecturer |
+| Mar. 2021 | IROS2020 Participation Report (Newsletter No. 9, Grant-in-Aid for Scientific Research on Innovative Areas "Artificial Intelligence and Brain Science") | Report writing |
+| Apr. 2020 | Kiyukai News Digital Edition No. 98, "Comments from the FY2019 Kiyukai Award Recipients" (Ritsumeikan University Kiyukai) | Contribution |

@@ -107,23 +107,27 @@ sections:
     design:
       columns: '1'
   - block: markdown
-    id: outreach
+    id: contributions
     content:
-      title: '🌱 Outreach'
+      title: '🤝 Academic Service'
       subtitle: ''
       text: |-
+        ### Reviewing
+        | Type | Venues |
+        |---|---|
+        | Journals | IEEE Robotics and Automation Letters (3), Advanced Robotics (4) |
+        | International Conferences | ICRA 2027 (4), ICRA 2026 (1), RO-MAN 2026 (1), RO-MAN 2025 (1), ICONIP 2025 (1) |
+
+        ### Organized Sessions, Workshops, and Events
         | Date | Activity | Role |
         |---|---|---|
-        | Aug. 2026 | Kyoto University Open Campus 2026 (Kyoto University) | Organizing support |
-        | Dec. 2023 | SpCoRAP: Action Planning for Daily-Life Support Robots with Large Language Models and Spatial Concept Models (Matsuo Lab, The University of Tokyo, Advent Calendar 2023 "Foundation Models × Robotics") | Organizing support |
-        | Sep. 2023 | Visit of EMFUTECH students to the Emergent Systems Laboratory, Ritsumeikan University (MIRAI Innovation Research Institute) | Organizing support |
-        | Aug. 2023 | Open Campus 2023, College of Information Science and Engineering, Ritsumeikan University | Organizing support |
-        | Jul. 2023 | [Sciurus17 Use Case] Special Interview with Prof. Hagiwara, Ritsumeikan University (Part 2) (RT Robot Shop) | Interviewee support |
-        | Jun. 2023 | Visit of EMFUTECH students to the Emergent Systems Laboratory, Ritsumeikan University (MIRAI Innovation Research Institute) | Organizing support |
-        | Dec. 2022 | Housekeep: Tidying Tasks Using a Human Preference Dataset and Large Models (Matsuo Lab, The University of Tokyo, Advent Calendar 2022 "Foundation Models × Robotics") | Organizing support |
-        | Jun. 2022 | Learning About Technologies Behind Domestic Robots (BKC study program for 9th-grade students, Ritsumeikan Uji Junior High School) | Lecturer |
-        | Mar. 2021 | IROS2020 Participation Report (Newsletter No. 9, Grant-in-Aid for Scientific Research on Innovative Areas "Artificial Intelligence and Brain Science") | Report writing |
-        | Apr. 2020 | Kiyukai News Digital Edition No. 98, "Comments from the FY2019 Kiyukai Award Recipients" (Ritsumeikan University Kiyukai) | Contribution |
+        | Dec. 2026 | Organized Session "Symbol Emergence Systems in the Era of Physical AI: Toward Robots That Keep Learning in the Field," The 27th SICE System Integration Division Annual Conference (SI2026) (SICE) | Organizer, Session Chair, Reviewer |
+        | Sep. 2026 | The 15th Intelligent Home Robotics Workshop (RSJ Technical Committee on Intelligent Home Robotics) | Organizer |
+        | Apr. 2026 | Introductory Course on Physical AI (Masatoshi Nagano, Kazuki Miyazawa, Shoichi Hasegawa) | Organizer |
+        | Sep. 2024 | Organized Session "Probabilistic Robotics and Data-Driven Robotics: Recognition, Action Learning, and Symbol Emergence," The 42nd Annual Conference of the Robotics Society of Japan (RSJ) | Session Chair, Reviewer |
+        | Sep. 2024 | Avatar Land (Moonshot R&D Program Goal 1 Project "The Realization of an Avatar-Symbiotic Society where Everyone can Perform Active Roles without Constraint," JAMBASE, Osaka University Mirai Sohatsu Hive, Grand Green Osaka) | Organizer |
+
+        Other academic service and outreach activities are listed on the [Publications](/en/publications/#contributions) page.
     design:
       columns: '1'
   - block: resume-skills
